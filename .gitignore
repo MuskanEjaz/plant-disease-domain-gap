@@ -1,7 +1,30 @@
-# datasets and large files stay out of git
+# Local data, training state and private transfer bundles
 data/
 *.pt
+*.pth
+*.ckpt
+*.safetensors
 *.zip
+outputs/swin_external/
+outputs/smoke/
+
+# Original Colab exports are tracked in results/baseline_colab/
+/baseline_test_scores.csv
+/plantdoc_confusion_matrix.png
+/plantdoc_per_class.csv
+
+# Environments, credentials and local tooling
+.venv*/
+venv/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.github/modernize/.runtime/
 .ipynb_checkpoints/
 __pycache__/
+*.py[cod]
+.pytest_cache/
 .DS_Store
+Thumbs.db

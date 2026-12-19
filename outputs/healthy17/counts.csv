@@ -1,0 +1,18 @@
+label,test,train,val,PlantWild
+Apple___Apple_scab,127,428,75,56
+Apple___healthy,286,1151,203,70
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,107,345,61,35
+Corn_(maize)___healthy,250,775,137,30
+Grape___Black_rot,168,860,152,38
+Grape___healthy,100,274,49,33
+Potato___Early_blight,164,711,125,36
+Potato___Late_blight,212,670,118,43
+Potato___healthy,32,102,18,45
+Squash___Powdery_mildew,378,1238,219,54
+Tomato___Bacterial_spot,436,1437,254,48
+Tomato___Early_blight,215,667,118,59
+Tomato___Late_blight,375,1297,229,54
+Tomato___Leaf_Mold,172,663,117,39
+Tomato___Septoria_leaf_spot,337,1219,215,33
+Tomato___Tomato_mosaic_virus,66,261,46,35
+Tomato___healthy,330,1067,188,34

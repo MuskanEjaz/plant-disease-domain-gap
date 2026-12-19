@@ -1,0 +1,5 @@
+method,domain,seed,accuracy_pct,macro_f1_pct
+B0,PlantVillage test,,92.45556764599202,92.0785922210818
+green crop,PlantVillage test,,90.09793253536452,88.39837364594729
+B0,PlantDoc test,,33.33333333333333,34.88795518207282
+green crop,PlantDoc test,,31.313131313131315,33.06729076550049

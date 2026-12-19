@@ -4,6 +4,12 @@ This project measures how well a plant disease classifier trained on controlled 
 
 **Team:** Muskan Ejaz, Juwairiya Haroon, Zainab Hashmi.
 
+**External test result.** On 530 screened PlantWild images, the frozen ResNet-18 baseline reached 21.91% macro-F1. Jointly fine-tuned Swin-T with flip averaging reached 59.52% in a separate seed-0 run. The gain was 37.60 percentage points (95% paired bootstrap interval 33.05–41.98).
+
+[Run the experiments](#how-to-run) · [Field errors and calibration](docs/Field_Analysis.md) · [PlantWild benchmark](docs/PlantWild.md) · [Healthy classes](docs/Healthy17.md)
+
+![Per-class F1 on PlantWild for ResNet-18 and Swin-T](outputs/plantwild/swin_class_comparison.png)
+
 ## Headline results
 
 All numbers are on the fixed, held-out test sets: PlantVillage test (2,757 images) and PlantDoc test (99 images). Values are percentages.
@@ -46,8 +52,8 @@ Generic crop-only labels were left out. Tomato two-spotted spider mite has no Pl
 1. Every pilot image was decoded, and none was unreadable.
 2. SHA-256 hashes found three PlantVillage training files identical to PlantVillage test images, plus five more copies inside the training pool. All eight were removed. The seed-42 stratified 15% split then gives **9,796 training / 1,729 validation** images.
 3. Before any PlantDoc *training* image is used, each one is compared with all 99 PlantDoc test images by SHA-256 and by a 64-bit perceptual difference hash (dHash, Hamming distance ≤ 6). Of the 1,083 PlantDoc training files in the 12 classes:
-   * **6** are byte-identical to a test image;
-   * **1** duplicates another training file;
+   * **6** unique hashes match a test or source image.
+   * **1** extra file duplicates another training file. The audit excludes the remaining representative too, since the [identical files](error_analysis_results/conflicting_groups.csv) have conflicting potato early and late blight labels.
    * **4** are re-encoded visual copies of test images that SHA-256 missed. Two of these carry a *different crop label* (tomato vs. potato) in train and test, so PlantDoc contains label noise.
 
    All flagged images were removed. The remaining 1,071 images were split (stratified, seed 42) into **856 field-adaptation** and **215 field-validation** images. PlantDoc test was never changed.
@@ -100,7 +106,7 @@ Every choice uses validation data only. PlantDoc test is evaluated once per sele
 
 ## How to run
 
-The notebooks download both datasets themselves. The two new notebooks were executed locally (results below). They also contain Colab paths (`/content`), but have not yet been re-run in Colab.
+For the baseline, Grad-CAM, calibration and adaptation experiments, open [Field_Analysis.ipynb](Field_Analysis.ipynb) in Google Colab and run the cells in order. It downloads PlantVillage and PlantDoc. To run locally, use Python 3.12 in a virtual environment and start from the repository root.
 
 ```bash
 pip install -r requirements.txt
@@ -108,10 +114,12 @@ jupyter notebook
 ```
 
 1. `Plant_Disease_Domain_Gap.ipynb`: the original baseline notebook (Colab).
-2. `Plant_Disease_Domain_Gap_Experiments.ipynb`: data audit, B0 reproduction, E1, E2, E3 and figures. Outputs go to `outputs/`.
+2. `Plant_Disease_Domain_Gap_Experiments.ipynb`: data audit, B0 reproduction, E1, E2, E3 and figures. New runs write to `outputs/error_analysis/`. The original results are under `outputs/`.
 3. `Plant_Disease_Domain_Gap_Part2_Field_Improvement.ipynb`: P1 and P2. Outputs go to `outputs/part2/`.
 
-Locally, data is stored in `../data` (set `PDG_ROOT` to change this). `PDG_SMOKE=1` runs a quick check of the code on a small subset. On macOS, six PlantDoc file names collide because the disk is case-insensitive. Restore the second copy with `git show` (one affected image is in the pilot).
+The Part 1 and Part 2 notebooks default to `../data`. Field Analysis and the scripts use `./data`. Set `PDG_ROOT` to share a dataset directory across notebooks. Field Analysis handles PlantDoc case collisions on Windows and macOS. The original notebooks assume case-sensitive file names.
+
+For an offline check, run `python scripts/check_field_analysis.py`. This uses synthetic inputs and does not measure model performance. See the [reproduction guide](docs/Reproduction.md) for script order, data archives and the Swin-T checkpoint requirements.
 
 Measured run time on an Apple M4 (B0 on CPU, the rest on the M4 GPU via PyTorch MPS): Part 1 ≈ 45 min, Part 2 ≈ 72 min. Environment: Python 3.12, PyTorch 2.14, torchvision 0.29, scikit-learn 1.9, pandas 3.0.
 
@@ -126,12 +134,95 @@ Measured run time on an Apple M4 (B0 on CPU, the rest on the M4 GPU via PyTorch 
 | `outputs/plantdoc_*` | Per-class scores and per-image predictions |
 | `outputs/part2/` | Backbone comparison, joint fine-tuning runs, per-class scores, predictions |
 | `outputs/fig_*.png` | Notebook figures |
+| `scripts/` | Data preparation, training, calibration, evaluation and offline checks |
+| `error_analysis_results/` | Colab field analysis exports and labelled Grad-CAM figures |
+| `outputs/field_calibration/` | Validation manifest and B0 temperature scaling results |
+| `outputs/plantwild/` | Overlap audit, baseline evaluation and class comparison |
+| `SwinT_seed0_results/` | Final 12-epoch reproduction and external evaluation |
+| `outputs/healthy17/` | Expanded splits, health status errors and class scores |
 
 Model checkpoints (`*.pt`) are produced by the notebooks and are not committed, because of their size.
+
+## Paired field evaluation and confidence calibration
+
+Run `python scripts/paired_field.py` from the repository to reproduce [the paired comparison](outputs/paired_field_gain.csv) from saved predictions. On the same 99 PlantDoc images, B0 scored 34.89% macro-F1 and P2 seed 0 with flip TTA scored 67.91%. The gain was **33.02 percentage points** (95% paired bootstrap interval 24.07 to 42.22). Accuracy rose from 33.33% to 66.67%.
+
+The script matches each image by class folder and filename and checks agreement on ground truth. It resamples images within each true class 10,000 times with seed 42, using the same draws for both models. The percentile interval reflects sampling variation at fixed class counts. Only seed 0 has saved P2 predictions, so the interval excludes training variability. The headline table reports three-seed means.
+
+Running the B0 and P2 evaluation cells with trained models now writes `b0_ece.csv` and `b0_reliability.csv` under `outputs/`, and corresponding `p2_*.csv` files under `outputs/part2/`. Each test domain is evaluated separately, with P2 results split by seed and TTA. Top-label expected calibration error (ECE) averages the absolute difference between accuracy and mean confidence across ten equal-width bins, weighted by sample count. Bin indices run from 0 to 9, with confidence 1 included in bin 9. Empty bins are omitted. Lower ECE indicates closer agreement. The original label-only exports cannot establish ECE.
+
+## Field analysis results
+
+The [Colab run](error_analysis_results/) reproduced B0 at epoch 3. All 99 field predictions match the original export. **Lab calibration improved while field calibration worsened.** Fitting a temperature of 0.7003 on 1,729 PlantVillage validation images raised confidence on both test sets without changing predictions.
+
+| Test domain | Accuracy | Mean confidence, raw to scaled | ECE, raw to scaled (pp) |
+| --- | ---: | ---: | ---: |
+| PlantVillage | 92.46% | 87.11% to 92.00% | 5.38 to 0.92 |
+| PlantDoc | 33.33% | 73.39% to 81.57% | 40.52 to 49.71 |
+
+At 90% confidence or higher, 16 of 25 raw field predictions were wrong. After scaling, 31 of 48 were wrong. See the [reliability diagram](error_analysis_results/reliability.png) and [metrics](error_analysis_results/calibration.csv).
+
+* [Green cropping](error_analysis_results/crop.csv) reduced field macro-F1 from 34.89% to 33.07% and lab macro-F1 from 92.08% to 88.40%.
+* [DANN on frozen features](error_analysis_results/dann.csv) averaged 30.36 +/- 4.60% field macro-F1 against 30.45 +/- 1.65% for its matched source projection (mean +/- sample SD, three seeds). Neither improved on B0.
+* Two [high-confidence field errors](error_analysis_results/PlantDoc_wrong.png) highlight damaged leaf tissue. The third highlights a greenhouse in a document image. See the [nine-image review](outputs/gradcam_review.csv) and [interpretation](docs/Field_Analysis.md).
+
+### Field-based temperature scaling
+
+Fitting B0 on the 215 labelled PlantDoc validation images reduced **field ECE by 29.48 percentage points** relative to unscaled predictions. Only the temperature changed. The checkpoint and predicted labels stayed fixed.
+
+| Temperature source | Temperature | Field confidence | Field ECE (pp) | Field NLL | Lab ECE (pp) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Unscaled | 1.0000 | 73.39% | 40.52 | 3.593 | 5.38 |
+| PlantVillage validation | 0.7003 | 81.57% | 49.71 | 4.858 | 0.92 |
+| PlantDoc validation | 3.5879 | 29.92% | 11.04 | 2.162 | 51.85 |
+
+The field temperature brought mean confidence closer to 33.33% field accuracy but made the lab predictions substantially underconfident. Field macro-F1 stayed at 34.89%. This experiment uses labelled field data. The 99-image field test gives limited precision for individual confidence bins.
+
+[Comparison](outputs/field_calibration/comparison.csv) · [Reliability plots](outputs/field_calibration/reliability.png) · [Reproduction details](docs/Field_Analysis.md#5-confidence)
+
+## External evaluation on PlantWild v1
+
+The frozen B0 checkpoint correctly classified **133 of 530 screened test images** across the same 12 categories. Accuracy was 25.09% (95% bootstrap interval 22.26–27.92%) and macro-F1 was 21.91% (19.02–24.68%). B0 scored 34.89% macro-F1 on PlantDoc.
+
+| Temperature fitted on | Mean confidence | ECE (pp) | Negative log likelihood |
+| --- | ---: | ---: | ---: |
+| Unscaled | 70.48% | 45.39 | 3.964 |
+| PlantVillage validation | 79.57% | 54.48 | 5.358 |
+| PlantDoc validation | 28.06% | 5.49 | 2.311 |
+
+The PlantDoc temperature transferred to PlantWild without any refitting. It reduced overconfidence while leaving all predictions unchanged. B0 predicted tomato late blight for 321 images, of which only 48 had that label.
+
+[Screening and reproduction](docs/PlantWild.md) · [Comparison](outputs/plantwild/comparison.csv) · [Confusion matrix](outputs/plantwild/confusion.png) · [Per-class scores](outputs/plantwild/per_class.csv)
+
+### Swin-T on the same 530 images
+
+The seed-0 reproduction selected epoch 9 of 12 by mean validation macro-F1. With flip averaging, Swin-T classified **315 of 530** images correctly and gained **37.60 percentage points of macro-F1** over B0 (paired 95% bootstrap interval 33.05–41.98). F1 improved for every class. This is a separate single run from the three-seed P2 summary above.
+
+| Model | Accuracy | Macro-F1 | Raw ECE (pp) | PlantDoc-calibrated ECE (pp) |
+| --- | ---: | ---: | ---: | ---: |
+| B0 | 25.09% | 21.91% | 45.39 | 5.49 |
+| Swin-T, plain | 60.00% | 59.83% | 7.10 | 6.20 |
+| Swin-T, flip averaging | 59.43% | 59.52% | 6.61 | 4.18 |
+
+Plain inference scored slightly higher on PlantWild. Flip averaging gave lower calibration error. Each model used its own validation-fitted temperature. The comparison changes both the backbone and access to labelled field images.
+
+[Evaluation details](docs/PlantWild.md#swin-t-reproduction) · [Class comparison figure](outputs/plantwild/swin_class_comparison.pdf) · [All scores](SwinT_seed0_results/replica/comparison.csv) · [Colab notebook](SwinT_Independent_Evaluation_Colab.ipynb)
+
+## Healthy leaf extension (H17)
+
+H17 adds healthy apple, corn, grape, potato and tomato. The frozen ResNet-18 encoder feeds a new 17-class linear head trained on PlantVillage. Epoch 3 reached 92.23% lab validation macro-F1. The original 12-class checkpoint remains unchanged.
+
+| Test set | Images | Accuracy | Macro-F1 | Healthy recall, any crop |
+| --- | ---: | ---: | ---: | ---: |
+| PlantVillage | 3,755 | 94.14% | 93.33% | 99.50% |
+| PlantWild v1 | 742 | 20.49% | 18.17% | 8.96% |
+
+H17 labelled **193 of 212 healthy field images as diseased**, including 158 as tomato late blight. On the same 530 diseased field images, macro-F1 was 22.16% for H17 and 21.91% for B0. The healthy categories broadened coverage but did little to improve disease recognition in the field.
+
+[Methods and findings](docs/Healthy17.md) · [Matched comparisons](outputs/healthy17/results.csv) · [Health status errors](outputs/healthy17/health_status.csv) · [Field class scores](outputs/healthy17/PlantWild_classes.csv)
 
 ## Remaining work (final term)
 
 * A larger field evaluation: cross-validation over the PlantDoc pool, and more field images per class.
-* Unsupervised domain adaptation (e.g. DANN) using unlabelled field images.
-* Leaf localisation or cropping before classification, and calibration of confidence scores.
-* Extending beyond the 12-class pilot to healthy classes.
+* Investigate leaf segmentation and adaptation with a trainable backbone.
+* Evaluate whether labelled healthy field training images reduce false disease predictions on an independent test set.

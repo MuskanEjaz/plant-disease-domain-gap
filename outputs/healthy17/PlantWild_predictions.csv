@@ -1,0 +1,743 @@
+path,label,predicted,confidence,healthy_probability,correct
+data/data_1/11-5.jpg,Apple___Apple_scab,Tomato___Late_blight,0.7721279,0.1408211,False
+data/data_1/118.jpg,Apple___Apple_scab,Tomato___Early_blight,0.8491969,0.0042104907,False
+data/data_1/24-4.jpg,Apple___Apple_scab,Tomato___Late_blight,0.39787853,0.049898,False
+data/data_1/3-5.jpg,Apple___Apple_scab,Tomato___Late_blight,0.6805625,0.011643365,False
+data/data_1/30-3.jpg,Apple___Apple_scab,Potato___Early_blight,0.6352243,0.0030937565,False
+data/data_1/31-4.jpg,Apple___Apple_scab,Tomato___Early_blight,0.45230278,0.0057061235,False
+data/data_1/38-4.jpg,Apple___Apple_scab,Potato___Late_blight,0.78534126,1.7336446e-05,False
+data/data_1/48-5.jpg,Apple___Apple_scab,Tomato___Late_blight,0.91945183,0.009229823,False
+data/data_1/49-4.jpg,Apple___Apple_scab,Apple___Apple_scab,0.48598891,0.0045518125,True
+data/data_1/5-5.jpg,Apple___Apple_scab,Tomato___Late_blight,0.7950398,0.012744477,False
+data/data_1/54-3.jpg,Apple___Apple_scab,Potato___Late_blight,0.5910285,4.9368668e-05,False
+data/data_1/61-4.jpg,Apple___Apple_scab,Tomato___Late_blight,0.70739233,0.26600233,False
+data/data_1/64-3.jpg,Apple___Apple_scab,Tomato___Early_blight,0.53855187,0.026800359,False
+data/data_1/66-4.jpg,Apple___Apple_scab,Tomato___Late_blight,0.9446869,0.040541016,False
+data/data_1/68 - Copy.jpg,Apple___Apple_scab,Grape___Black_rot,0.802275,0.03302637,False
+data/data_1/73-3.jpg,Apple___Apple_scab,Potato___Early_blight,0.5826923,0.0027015724,False
+data/data_1/76-2.jpg,Apple___Apple_scab,Tomato___Early_blight,0.48716873,0.00023038637,False
+data/data_1/9-5.jpg,Apple___Apple_scab,Tomato___Late_blight,0.6728202,0.050331507,False
+data/data_1/96-3.jpg,Apple___Apple_scab,Tomato___Early_blight,0.9019068,0.0019810603,False
+data/data_1/google_0009-3.jpg,Apple___Apple_scab,Tomato___Late_blight,0.60186857,0.04001114,False
+data/data_1/google_0011-5.jpg,Apple___Apple_scab,Potato___Early_blight,0.9104389,8.302607e-05,False
+data/data_1/google_0016-4.jpg,Apple___Apple_scab,Tomato___Late_blight,0.59184206,0.006799489,False
+data/data_1/google_0020-2.jpg,Apple___Apple_scab,Potato___Early_blight,0.74967283,0.00014597275,False
+data/data_1/google_0023-4.jpg,Apple___Apple_scab,Grape___Black_rot,0.7456527,0.011565584,False
+data/data_1/google_0028-3.jpg,Apple___Apple_scab,Tomato___Early_blight,0.47285408,0.0054833414,False
+data/data_1/google_0034-3.jpg,Apple___Apple_scab,Potato___Early_blight,0.80359197,3.6086287e-05,False
+data/data_1/google_0050-3.jpg,Apple___Apple_scab,Grape___Black_rot,0.61516964,0.012307858,False
+data/data_1/google_0057-4.jpg,Apple___Apple_scab,Potato___Early_blight,0.45968592,0.00023135354,False
+data/data_1/google_0073-4.jpg,Apple___Apple_scab,Potato___Late_blight,0.36637697,0.009415004,False
+data/data_1/google_0092-4.jpg,Apple___Apple_scab,Potato___Early_blight,0.42751732,0.010017792,False
+data/data_1/google_0095-3.jpg,Apple___Apple_scab,Grape___Black_rot,0.5025961,0.023500409,False
+data/data_1/google_0103-2.jpg,Apple___Apple_scab,Apple___Apple_scab,0.41312072,0.0009227302,True
+data/data_1/google_0106-3.jpg,Apple___Apple_scab,Tomato___Early_blight,0.5386627,0.034511644,False
+data/data_1/google_0108-2.jpg,Apple___Apple_scab,Tomato___Early_blight,0.574861,0.025767896,False
+data/data_1/google_0113-4.jpg,Apple___Apple_scab,Tomato___Late_blight,0.83956575,0.014681626,False
+data/data_1/google_0124-3.jpg,Apple___Apple_scab,Grape___Black_rot,0.4779557,0.00067859807,False
+data/data_1/google_0136-3.jpg,Apple___Apple_scab,Grape___Black_rot,0.8871204,0.0023783287,False
+data/data_1/google_0144-2.jpg,Apple___Apple_scab,Tomato___Early_blight,0.45845807,0.003334567,False
+data/data_1/google_0152-3.jpg,Apple___Apple_scab,Potato___Late_blight,0.59193105,0.00028023252,False
+data/data_1/google_0155-4.jpg,Apple___Apple_scab,Potato___Early_blight,0.49651787,0.0029165405,False
+data/data_1/google_0168-3.jpg,Apple___Apple_scab,Tomato___Late_blight,0.60966855,0.00060877955,False
+data/data_1/google_0177-4.jpg,Apple___Apple_scab,Tomato___Late_blight,0.666605,0.27144524,False
+data/data_1/google_0178-2.jpg,Apple___Apple_scab,Tomato___Late_blight,0.7015648,0.002451629,False
+data/data_1/google_0183-3.jpg,Apple___Apple_scab,Tomato___Late_blight,0.6981256,0.0015619339,False
+data/data_1/google_0184-2.jpg,Apple___Apple_scab,Tomato___Septoria_leaf_spot,0.33169162,0.01279301,False
+data/data_1/google_0193-2.jpg,Apple___Apple_scab,Tomato___Late_blight,0.5794205,0.0014325768,False
+data/data_1/google_0201-4.jpg,Apple___Apple_scab,Potato___Late_blight,0.4711844,0.029283114,False
+data/data_1/google_0212-2.jpg,Apple___Apple_scab,Tomato___Late_blight,0.7281517,0.00059918966,False
+data/data_1/google_0219-2.jpg,Apple___Apple_scab,Tomato___Late_blight,0.49531117,0.42708388,False
+data/data_1/google_0236-2.jpg,Apple___Apple_scab,Potato___Early_blight,0.80485773,2.9898296e-05,False
+data/data_1/google_0247.jpg,Apple___Apple_scab,Tomato___Early_blight,0.5723679,0.0001848123,False
+data/data_1/google_0273.jpg,Apple___Apple_scab,Tomato___Early_blight,0.59660804,0.007935483,False
+data/data_1/google_0287.jpg,Apple___Apple_scab,Tomato___Late_blight,0.6156465,0.0003712196,False
+data/data_1/google_0302.jpg,Apple___Apple_scab,Tomato___Late_blight,0.7313579,0.0010471186,False
+data/data_1/google_0304.jpg,Apple___Apple_scab,Tomato___Early_blight,0.27394208,0.14061567,False
+data/data_1/google_0331.jpg,Apple___Apple_scab,Tomato___Late_blight,0.7024882,0.040003434,False
+data/data_10/157-10.jpg,Grape___Black_rot,Tomato___Late_blight,0.5117164,0.009840756,False
+data/data_10/158-13.jpg,Grape___Black_rot,Tomato___Late_blight,0.9475581,0.00015189282,False
+data/data_10/171-15.jpg,Grape___Black_rot,Tomato___Late_blight,0.90326583,0.011998111,False
+data/data_10/19-35.jpg,Grape___Black_rot,Tomato___Septoria_leaf_spot,0.4540295,0.019555192,False
+data/data_10/31-37.jpg,Grape___Black_rot,Tomato___Late_blight,0.89836586,0.000773381,False
+data/data_10/38-35.jpg,Grape___Black_rot,Tomato___Late_blight,0.77441293,0.04714529,False
+data/data_10/5-44.jpg,Grape___Black_rot,Tomato___Early_blight,0.552629,0.003095666,False
+data/data_10/50-29.jpg,Grape___Black_rot,Tomato___Late_blight,0.5182677,0.022640603,False
+data/data_10/53-27.jpg,Grape___Black_rot,Grape___Black_rot,0.44913864,0.21479098,True
+data/data_10/58-29.jpg,Grape___Black_rot,Tomato___Early_blight,0.5074718,0.007592013,False
+data/data_10/67-22.jpg,Grape___Black_rot,Tomato___Late_blight,0.8886984,0.008803275,False
+data/data_10/79-20.jpg,Grape___Black_rot,Tomato___Bacterial_spot,0.6307635,0.000820908,False
+data/data_10/96-22.jpg,Grape___Black_rot,Tomato___Late_blight,0.97451675,2.6693111e-05,False
+data/data_10/google_0001-41.jpg,Grape___Black_rot,Grape___Black_rot,0.63965106,0.022355137,True
+data/data_10/google_0015-33.jpg,Grape___Black_rot,Grape___Black_rot,0.86167485,0.0014187307,True
+data/data_10/google_0024-34.jpg,Grape___Black_rot,Grape___Black_rot,0.56038696,0.06649562,True
+data/data_10/google_0041-22.jpg,Grape___Black_rot,Tomato___Late_blight,0.520363,0.0034431699,False
+data/data_10/google_0050-24.jpg,Grape___Black_rot,Tomato___Early_blight,0.86275274,0.0012064443,False
+data/data_10/google_0052-23.jpg,Grape___Black_rot,Apple___Apple_scab,0.4110927,0.023544151,False
+data/data_10/google_0067-24.jpg,Grape___Black_rot,Tomato___Late_blight,0.30215058,0.1266832,False
+data/data_10/google_0068-28.jpg,Grape___Black_rot,Tomato___Late_blight,0.6402597,0.0020567884,False
+data/data_10/google_0071-30.jpg,Grape___Black_rot,Grape___Black_rot,0.5008875,0.0039144377,True
+data/data_10/google_0087-20.jpg,Grape___Black_rot,Grape___Black_rot,0.8325677,0.046660967,True
+data/data_10/google_0088-16.jpg,Grape___Black_rot,Tomato___Late_blight,0.9343358,0.016652443,False
+data/data_10/google_0090-21.jpg,Grape___Black_rot,Tomato___Early_blight,0.27702042,0.012213899,False
+data/data_10/google_0093-22.jpg,Grape___Black_rot,Tomato___Late_blight,0.95103186,0.0007210003,False
+data/data_10/google_0128-18.jpg,Grape___Black_rot,Tomato___Early_blight,0.916514,0.00026955598,False
+data/data_10/google_0133 - Copy (2).jpg,Grape___Black_rot,Tomato___Late_blight,0.9028436,0.009341314,False
+data/data_10/google_0153-20.jpg,Grape___Black_rot,Tomato___Late_blight,0.4974307,0.0020405727,False
+data/data_10/google_0171-16.jpg,Grape___Black_rot,Tomato___Early_blight,0.48480982,0.007309186,False
+data/data_10/google_0188-18.jpg,Grape___Black_rot,Grape___Black_rot,0.7953254,0.02155619,True
+data/data_10/google_0202-13.jpg,Grape___Black_rot,Tomato___Late_blight,0.98999804,0.000860952,False
+data/data_10/google_0223-12.jpg,Grape___Black_rot,Tomato___Early_blight,0.80010647,0.0026679358,False
+data/data_10/google_0233-9.jpg,Grape___Black_rot,Tomato___Late_blight,0.7433135,0.1282597,False
+data/data_10/google_0237-15.jpg,Grape___Black_rot,Tomato___Late_blight,0.6833913,0.09215809,False
+data/data_10/google_0291-6.jpg,Grape___Black_rot,Tomato___Late_blight,0.63645494,0.3124736,False
+data/data_10/google_0307-7.jpg,Grape___Black_rot,Tomato___Late_blight,0.9968875,0.0017876371,False
+data/data_10/google_0320 - Copy.jpg,Grape___Black_rot,Tomato___Early_blight,0.5682209,0.032888696,False
+data/data_13/1-52.jpg,Potato___Late_blight,Tomato___Early_blight,0.657587,4.697109e-06,False
+data/data_13/10-49.jpg,Potato___Late_blight,Tomato___Late_blight,0.5544791,0.022241827,False
+data/data_13/100-16.jpg,Potato___Early_blight,Tomato___Late_blight,0.44402537,0.0020723415,False
+data/data_13/105-16.jpg,Potato___Late_blight,Grape___Black_rot,0.36758032,0.03422705,False
+data/data_13/12-52.jpg,Potato___Late_blight,Tomato___Early_blight,0.60248387,0.00074932957,False
+data/data_13/15-48.jpg,Potato___Early_blight,Tomato___Late_blight,0.9122469,0.008155207,False
+data/data_13/16-50.jpg,Potato___Late_blight,Tomato___Late_blight,0.4904761,0.0073015383,False
+data/data_13/19-45.jpg,Potato___Early_blight,Tomato___Late_blight,0.5592393,0.0014861759,False
+data/data_13/19-46.jpg,Potato___Late_blight,Tomato___Late_blight,0.32793558,0.007844896,False
+data/data_13/28-37.jpg,Potato___Late_blight,Tomato___Early_blight,0.69555753,0.0006461225,False
+data/data_13/3-56.jpg,Potato___Early_blight,Tomato___Early_blight,0.25599578,0.054406766,False
+data/data_13/30 - Copy-2.jpg,Potato___Early_blight,Potato___Early_blight,0.505488,0.025307132,True
+data/data_13/34-42.jpg,Potato___Early_blight,Tomato___Late_blight,0.901229,0.0013639843,False
+data/data_13/4-54.jpg,Potato___Late_blight,Tomato___Late_blight,0.7554107,0.00070768606,False
+data/data_13/42-38.jpg,Potato___Early_blight,Tomato___Early_blight,0.7511598,0.008963748,False
+data/data_13/44-41.jpg,Potato___Early_blight,Grape___Black_rot,0.28330037,0.040395208,False
+data/data_13/45 - Copy.jpg,Potato___Late_blight,Tomato___Late_blight,0.916289,0.008591792,False
+data/data_13/47-39.jpg,Potato___Late_blight,Tomato___Early_blight,0.47315934,0.031048391,False
+data/data_13/53-34.jpg,Potato___Early_blight,Tomato___Late_blight,0.9611909,0.0034749417,False
+data/data_13/57-27.jpg,Potato___Early_blight,Tomato___Late_blight,0.9106746,0.003629056,False
+data/data_13/6-54.jpg,Potato___Early_blight,Tomato___Early_blight,0.8283937,0.00045692292,False
+data/data_13/61-26.jpg,Potato___Early_blight,Tomato___Late_blight,0.65048736,0.0025364794,False
+data/data_13/61-27.jpg,Potato___Late_blight,Tomato___Late_blight,0.7348269,0.0031904348,False
+data/data_13/69-30.jpg,Potato___Early_blight,Tomato___Late_blight,0.73685384,0.00033277256,False
+data/data_13/71-26.jpg,Potato___Late_blight,Potato___Late_blight,0.58894587,0.0004471409,True
+data/data_13/81-17.jpg,Potato___Late_blight,Tomato___Early_blight,0.5027497,0.000424142,False
+data/data_13/82-22.jpg,Potato___Late_blight,Tomato___Late_blight,0.5878323,0.03806712,False
+data/data_13/87-17.jpg,Potato___Late_blight,Tomato___Late_blight,0.39616662,0.039109785,False
+data/data_13/9-47.jpg,Potato___Early_blight,Tomato___Late_blight,0.6727805,0.008945522,False
+data/data_13/9-48.jpg,Potato___Late_blight,Tomato___Early_blight,0.53681207,0.016980648,False
+data/data_13/add (4)-3.jpg,Potato___Late_blight,Tomato___Late_blight,0.70829475,0.008922065,False
+data/data_13/add (7)-3.jpg,Potato___Late_blight,Tomato___Late_blight,0.83235884,0.0008409592,False
+data/data_13/google_0000-51.jpg,Potato___Late_blight,Tomato___Late_blight,0.9706799,0.0015403307,False
+data/data_13/google_0002-53.jpg,Potato___Late_blight,Tomato___Late_blight,0.8875795,0.007450281,False
+data/data_13/google_0007-45.jpg,Potato___Early_blight,Tomato___Late_blight,0.34854475,0.009133346,False
+data/data_13/google_0010 - Copy (2)-2.jpg,Potato___Late_blight,Potato___Late_blight,0.70389545,0.0117671415,True
+data/data_13/google_0013-42.jpg,Potato___Late_blight,Tomato___Early_blight,0.54332876,0.0019209872,False
+data/data_13/google_0032-34.jpg,Potato___Late_blight,Tomato___Late_blight,0.9494245,0.0019105382,False
+data/data_13/google_0033-34.jpg,Potato___Late_blight,Potato___Early_blight,0.4998483,0.0565297,False
+data/data_13/google_0040-25.jpg,Potato___Early_blight,Potato___Early_blight,0.9653504,0.00024079863,True
+data/data_13/google_0045-32.jpg,Potato___Early_blight,Tomato___Late_blight,0.35644388,0.006262872,False
+data/data_13/google_0062 - Copy (2).jpg,Potato___Early_blight,Tomato___Late_blight,0.716456,0.05158713,False
+data/data_13/google_0075 - Copy (3).jpg,Potato___Early_blight,Tomato___Late_blight,0.39926353,0.008315495,False
+data/data_13/google_0077-27.jpg,Potato___Early_blight,Tomato___Late_blight,0.8849158,0.0025685774,False
+data/data_13/google_0079-25.jpg,Potato___Early_blight,Potato___Early_blight,0.7694649,0.035924096,True
+data/data_13/google_0080 - Copy.jpg,Potato___Early_blight,Tomato___Late_blight,0.6719896,0.005290348,False
+data/data_13/google_0083-32.jpg,Potato___Early_blight,Tomato___Early_blight,0.61895645,0.00826714,False
+data/data_13/google_0089-24.jpg,Potato___Late_blight,Tomato___Late_blight,0.97404397,3.1105412e-06,False
+data/data_13/google_0096-28.jpg,Potato___Early_blight,Tomato___Late_blight,0.3984341,0.0077148965,False
+data/data_13/google_0102-23.jpg,Potato___Late_blight,Tomato___Late_blight,0.86809367,0.0008747067,False
+data/data_13/google_0105-20.jpg,Potato___Early_blight,Potato___Late_blight,0.56338686,0.0007617449,False
+data/data_13/google_0118-22.jpg,Potato___Late_blight,Tomato___Late_blight,0.6632174,0.0018460621,False
+data/data_13/google_0135-26.jpg,Potato___Late_blight,Tomato___Late_blight,0.858808,0.008090751,False
+data/data_13/google_0139 - Copy (2).jpg,Potato___Early_blight,Tomato___Late_blight,0.7079288,0.0046378784,False
+data/data_13/google_0149-24.jpg,Potato___Early_blight,Potato___Early_blight,0.78742063,0.0004981492,True
+data/data_13/google_0153-23.jpg,Potato___Early_blight,Potato___Early_blight,0.74618685,0.0007018877,True
+data/data_13/google_0154-19.jpg,Potato___Late_blight,Tomato___Late_blight,0.7018315,0.001952714,False
+data/data_13/google_0159-17.jpg,Potato___Late_blight,Tomato___Late_blight,0.9682745,0.0010642919,False
+data/data_13/google_0160-19.jpg,Potato___Late_blight,Tomato___Late_blight,0.5772503,0.13783655,False
+data/data_13/google_0162-17.jpg,Potato___Late_blight,Tomato___Late_blight,0.88221663,0.00783328,False
+data/data_13/google_0179-17.jpg,Potato___Late_blight,Potato___Late_blight,0.8151025,0.004209782,True
+data/data_13/google_0182 - Copy.jpg,Potato___Late_blight,Tomato___Late_blight,0.48294505,0.24306794,False
+data/data_13/google_0183-19.jpg,Potato___Late_blight,Tomato___Late_blight,0.97309285,0.0006333397,False
+data/data_13/google_0184-18.jpg,Potato___Early_blight,Potato___Early_blight,0.5018724,0.0011142874,True
+data/data_13/google_0185-18.jpg,Potato___Early_blight,Tomato___Late_blight,0.4741504,0.006848369,False
+data/data_13/google_0212-20.jpg,Potato___Late_blight,Tomato___Late_blight,0.95783985,0.005765207,False
+data/data_13/google_0213 - Copy (2).jpg,Potato___Late_blight,Potato___Late_blight,0.6869442,0.035327587,True
+data/data_13/google_0213 - Copy (6).jpg,Potato___Early_blight,Potato___Early_blight,0.9616762,0.000101584,True
+data/data_13/google_0213-18.jpg,Potato___Early_blight,Potato___Early_blight,0.8606222,7.345275e-05,True
+data/data_13/google_0230-12.jpg,Potato___Early_blight,Potato___Late_blight,0.85170805,1.1067227e-05,False
+data/data_13/google_0235-13.jpg,Potato___Late_blight,Tomato___Late_blight,0.9262178,0.00013288953,False
+data/data_13/google_0240-12.jpg,Potato___Late_blight,Tomato___Early_blight,0.824731,0.0034845239,False
+data/data_13/google_0253-13.jpg,Potato___Late_blight,Potato___Early_blight,0.47014663,0.0012095779,False
+data/data_13/google_0284-8.jpg,Potato___Early_blight,Tomato___Late_blight,0.85770553,0.017806303,False
+data/data_13/google_0306 - Copy (4).jpg,Potato___Late_blight,Potato___Late_blight,0.6293424,0.0061763576,True
+data/data_13/google_0306 - Copy (9).jpg,Potato___Early_blight,Potato___Early_blight,0.99136764,4.110073e-05,True
+data/data_13/google_0313 - Copy (2) - Copy.jpg,Potato___Late_blight,Tomato___Late_blight,0.8485387,0.0010205443,False
+data/data_13/google_0313 - Copy (3).jpg,Potato___Early_blight,Potato___Early_blight,0.29617366,0.03135943,True
+data/data_13/google_0320 - Copy-2.jpg,Potato___Late_blight,Potato___Late_blight,0.60628307,0.16180313,True
+data/data_15/108-18.jpg,Squash___Powdery_mildew,Tomato___Late_blight,0.7683787,0.020102715,False
+data/data_15/11-56.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.3520526,0.042455442,True
+data/data_15/170-24.jpg,Squash___Powdery_mildew,Tomato___Late_blight,0.43930605,0.012569175,False
+data/data_15/172-23.jpg,Squash___Powdery_mildew,Tomato___Early_blight,0.3983237,0.013931343,False
+data/data_15/18-55.jpg,Squash___Powdery_mildew,Tomato___Early_blight,0.7846133,0.046341617,False
+data/data_15/183-20.jpg,Squash___Powdery_mildew,Tomato___Late_blight,0.95000404,0.04285519,False
+data/data_15/28-45.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.48675606,0.0076752217,True
+data/data_15/35-50.jpg,Squash___Powdery_mildew,Tomato___Early_blight,0.34128806,0.018325798,False
+data/data_15/39-45.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.967771,0.008412766,True
+data/data_15/45-42.jpg,Squash___Powdery_mildew,Tomato___Late_blight,0.46431035,0.039862122,False
+data/data_15/50-44.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.5339704,0.060642485,True
+data/data_15/52-38.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.6710708,0.0022183598,True
+data/data_15/60-36.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.41236466,0.0092918025,True
+data/data_15/62-39.jpg,Squash___Powdery_mildew,Tomato___Late_blight,0.8809098,0.002814951,False
+data/data_15/7-58.jpg,Squash___Powdery_mildew,Apple___Apple_scab,0.32888085,0.028333418,False
+data/data_15/71-31.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.5180191,0.012938358,True
+data/data_15/72-29.jpg,Squash___Powdery_mildew,Tomato___Late_blight,0.77115804,0.01125841,False
+data/data_15/77-29.jpg,Squash___Powdery_mildew,Corn_(maize)___healthy,0.4220054,0.42495644,False
+data/data_15/78-32.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.4611055,0.01410276,True
+data/data_15/84-20.jpg,Squash___Powdery_mildew,Tomato___Late_blight,0.5302561,0.029505895,False
+data/data_15/google_0001-60.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.67164737,0.03785476,True
+data/data_15/google_0003-60.jpg,Squash___Powdery_mildew,Grape___Black_rot,0.36978352,0.09439452,False
+data/data_15/google_0024-48.jpg,Squash___Powdery_mildew,Tomato___Late_blight,0.49510252,0.0011877919,False
+data/data_15/google_0027-36.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.78441155,0.0007041891,True
+data/data_15/google_0035-37.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.86651343,0.013953698,True
+data/data_15/google_0041-33.jpg,Squash___Powdery_mildew,Tomato___Late_blight,0.44784153,0.0033567937,False
+data/data_15/google_0047-31.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.40317538,0.0065584504,True
+data/data_15/google_0058-39.jpg,Squash___Powdery_mildew,Tomato___Early_blight,0.48511267,0.020625046,False
+data/data_15/google_0064-39.jpg,Squash___Powdery_mildew,Tomato___Early_blight,0.8790811,0.002535609,False
+data/data_15/google_0076-28.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.42488173,0.06452476,True
+data/data_15/google_0080-23.jpg,Squash___Powdery_mildew,Tomato___Late_blight,0.4643935,0.013356867,False
+data/data_15/google_0099-25.jpg,Squash___Powdery_mildew,Grape___Black_rot,0.5777848,0.02825624,False
+data/data_15/google_0100-24.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.7628202,0.0047597717,True
+data/data_15/google_0106-21.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.31388372,0.2764308,True
+data/data_15/google_0120-25.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.4249151,0.020452676,True
+data/data_15/google_0122-25.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.70901036,0.087053716,True
+data/data_15/google_0134-25.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.9282566,0.003282373,True
+data/data_15/google_0142-19.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.44392705,0.027866252,True
+data/data_15/google_0147-27.jpg,Squash___Powdery_mildew,Tomato___Late_blight,0.7578582,0.0026751084,False
+data/data_15/google_0148-18.jpg,Squash___Powdery_mildew,Potato___Early_blight,0.48829833,0.065808035,False
+data/data_15/google_0150-17.jpg,Squash___Powdery_mildew,Grape___Black_rot,0.6312205,0.015593871,False
+data/data_15/google_0157-25.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.9539565,0.014564718,True
+data/data_15/google_0175-18.jpg,Squash___Powdery_mildew,Tomato___Late_blight,0.7442864,0.036808785,False
+data/data_15/google_0190-23.jpg,Squash___Powdery_mildew,Tomato___Late_blight,0.46251756,0.13573438,False
+data/data_15/google_0192-15.jpg,Squash___Powdery_mildew,Tomato___Early_blight,0.4507981,0.011790933,False
+data/data_15/google_0209-18.jpg,Squash___Powdery_mildew,Tomato___Late_blight,0.8164319,0.013350446,False
+data/data_15/google_0244-13.jpg,Squash___Powdery_mildew,Tomato___Late_blight,0.84517837,0.0026089908,False
+data/data_15/google_0247-12.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.80093116,0.0014895513,True
+data/data_15/google_0266-9.jpg,Squash___Powdery_mildew,Grape___Black_rot,0.28117332,0.01867799,False
+data/data_15/google_0274-13.jpg,Squash___Powdery_mildew,Tomato___Late_blight,0.37256166,0.0047080396,False
+data/data_15/google_0291-8.jpg,Squash___Powdery_mildew,Tomato___Early_blight,0.25788838,0.05154567,False
+data/data_15/google_0354-3.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.607592,0.016074922,True
+data/data_15/google_0364-4.jpg,Squash___Powdery_mildew,Tomato___Early_blight,0.74774796,0.00012167813,False
+data/data_15/google_0388-4.jpg,Squash___Powdery_mildew,Tomato___Late_blight,0.86350006,0.034133766,False
+data/data_16/10-60.jpg,Tomato___Bacterial_spot,Tomato___Early_blight,0.7158483,0.0001063901,False
+data/data_16/10-61.jpg,Tomato___Early_blight,Tomato___Late_blight,0.5720067,0.00079502194,False
+data/data_16/102-21.jpg,Tomato___Bacterial_spot,Tomato___Early_blight,0.90618116,2.459961e-05,False
+data/data_16/11 - Copy (2).jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.9663863,0.008871369,False
+data/data_16/114-16.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.6936901,0.00022228782,False
+data/data_16/118-16.jpg,Tomato___Early_blight,Tomato___Early_blight,0.5445683,0.0014689035,True
+data/data_16/12-63.jpg,Tomato___Bacterial_spot,Tomato___Early_blight,0.7298685,0.00078005483,False
+data/data_16/130-18.jpg,Tomato___Bacterial_spot,Tomato___Early_blight,0.49180958,0.004759717,False
+data/data_16/132-16.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.79676116,0.013266324,False
+data/data_16/143-23.jpg,Tomato___Early_blight,Tomato___Early_blight,0.5672938,0.012751809,True
+data/data_16/148-14.jpg,Tomato___Bacterial_spot,Grape___Black_rot,0.8977493,0.00020286044,False
+data/data_16/16-60.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.72629106,7.300924e-05,False
+data/data_16/161 - Copy (2).jpg,Tomato___Early_blight,Tomato___Late_blight,0.7793235,0.098344244,False
+data/data_16/175-16.jpg,Tomato___Early_blight,Tomato___Early_blight,0.68433446,0.002101964,True
+data/data_16/178-22.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.5970301,0.004531442,False
+data/data_16/178-23.jpg,Tomato___Early_blight,Tomato___Late_blight,0.5510802,0.00032512273,False
+data/data_16/179-19.jpg,Tomato___Early_blight,Squash___Powdery_mildew,0.4119774,0.0242752,False
+data/data_16/180-21.jpg,Tomato___Bacterial_spot,Corn_(maize)___healthy,0.9265193,0.95465106,False
+data/data_16/181-19.jpg,Tomato___Bacterial_spot,Corn_(maize)___healthy,0.5201999,0.52094364,False
+data/data_16/183-21.jpg,Tomato___Bacterial_spot,Apple___Apple_scab,0.36388528,0.028187491,False
+data/data_16/188-19.jpg,Tomato___Early_blight,Tomato___Late_blight,0.9803218,0.0016944885,False
+data/data_16/199 - Copy-2.jpg,Tomato___Early_blight,Tomato___Late_blight,0.5799179,0.008561445,False
+data/data_16/216-14.jpg,Tomato___Early_blight,Tomato___Early_blight,0.5243697,0.0008095815,True
+data/data_16/223-9.jpg,Tomato___Early_blight,Tomato___Late_blight,0.648035,0.0019918424,False
+data/data_16/227-12.jpg,Tomato___Early_blight,Tomato___Early_blight,0.51696515,0.0011097502,True
+data/data_16/23-47.jpg,Tomato___Early_blight,Tomato___Late_blight,0.7309794,0.002069691,False
+data/data_16/25 - Copy (2).jpg,Tomato___Early_blight,Tomato___Early_blight,0.393307,0.019752389,True
+data/data_16/25 - Copy (5).jpg,Tomato___Early_blight,Tomato___Late_blight,0.99362916,8.82486e-05,False
+data/data_16/25 - Copy (6).jpg,Tomato___Early_blight,Tomato___Late_blight,0.696368,0.021515416,False
+data/data_16/25-49.jpg,Tomato___Early_blight,Tomato___Late_blight,0.8524276,0.08767056,False
+data/data_16/252-8.jpg,Tomato___Early_blight,Tomato___Late_blight,0.7861489,0.016201438,False
+data/data_16/28-50.jpg,Tomato___Early_blight,Tomato___Late_blight,0.85239017,0.0899577,False
+data/data_16/291-6.jpg,Tomato___Early_blight,Tomato___Late_blight,0.73708314,0.03009052,False
+data/data_16/30-50.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.7921576,0.0006430482,False
+data/data_16/30-51.jpg,Tomato___Early_blight,Tomato___Late_blight,0.6416792,0.005499359,False
+data/data_16/316-6.jpg,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.7717395,0.00017107786,False
+data/data_16/37-48.jpg,Tomato___Bacterial_spot,Tomato___Early_blight,0.43722567,0.0054880315,False
+data/data_16/42-48.jpg,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.44247544,0.009829471,False
+data/data_16/44-48.jpg,Tomato___Bacterial_spot,Tomato___Early_blight,0.5702173,0.0019576885,False
+data/data_16/48-42.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.7412414,0.17632835,False
+data/data_16/5-69.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.73679566,0.019669482,False
+data/data_16/52 - Copy.jpg,Tomato___Early_blight,Tomato___Late_blight,0.58803403,0.00030122526,False
+data/data_16/56-41.jpg,Tomato___Bacterial_spot,Tomato___Early_blight,0.652326,0.0014839735,False
+data/data_16/6 - Copy (2).jpg,Tomato___Bacterial_spot,Tomato___Early_blight,0.44448364,0.0020581984,False
+data/data_16/62-42.jpg,Tomato___Bacterial_spot,Potato___Early_blight,0.9184361,0.0009668754,False
+data/data_16/67 - Copy-2.jpg,Tomato___Early_blight,Tomato___Late_blight,0.55776715,0.037317146,False
+data/data_16/74-32.jpg,Tomato___Early_blight,Tomato___Late_blight,0.5933348,0.004860865,False
+data/data_16/77-33.jpg,Tomato___Early_blight,Tomato___Early_blight,0.6126947,0.003586978,True
+data/data_16/80-26.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.8370026,0.09470655,False
+data/data_16/82 - Copy.jpg,Tomato___Early_blight,Tomato___Late_blight,0.6649773,0.044163354,False
+data/data_16/87-23.jpg,Tomato___Early_blight,Tomato___Early_blight,0.8399222,0.0006612891,True
+data/data_16/google_0002-65.jpg,Tomato___Bacterial_spot,Tomato___Early_blight,0.6103005,0.00080960256,False
+data/data_16/google_0009-41.jpg,Tomato___Bacterial_spot,Grape___Black_rot,0.8438901,0.0071657426,False
+data/data_16/google_0013-48.jpg,Tomato___Early_blight,Tomato___Late_blight,0.68461144,7.222262e-05,False
+data/data_16/google_0018-41.jpg,Tomato___Early_blight,Tomato___Early_blight,0.50563055,0.00015627046,True
+data/data_16/google_0020-41.jpg,Tomato___Early_blight,Tomato___Late_blight,0.46097767,0.012480814,False
+data/data_16/google_0030-44.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.65450114,0.0039833505,False
+data/data_16/google_0037-39.jpg,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.75053835,5.0784176e-05,False
+data/data_16/google_0045-39.jpg,Tomato___Early_blight,Tomato___Late_blight,0.8015276,0.01930744,False
+data/data_16/google_0046-38.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9210007,6.7383603e-06,True
+data/data_16/google_0050-37.jpg,Tomato___Early_blight,Tomato___Leaf_Mold,0.80059963,2.7196518e-05,False
+data/data_16/google_0053-36.jpg,Tomato___Bacterial_spot,Tomato___Early_blight,0.8387331,0.0014244977,False
+data/data_16/google_0055-32.jpg,Tomato___Bacterial_spot,Potato___Early_blight,0.7656498,2.361016e-06,False
+data/data_16/google_0057-43.jpg,Tomato___Early_blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.5550095,0.007022946,False
+data/data_16/google_0060-37.jpg,Tomato___Early_blight,Tomato___Early_blight,0.8393793,0.00069571956,True
+data/data_16/google_0066-34.jpg,Tomato___Bacterial_spot,Grape___Black_rot,0.82207566,0.005661861,False
+data/data_16/google_0066-35.jpg,Tomato___Early_blight,Tomato___Early_blight,0.8822783,0.00018567275,True
+data/data_16/google_0071-38.jpg,Tomato___Early_blight,Tomato___Early_blight,0.8494749,0.00019212737,True
+data/data_16/google_0072-32.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.84760153,0.002641475,False
+data/data_16/google_0076-30.jpg,Tomato___Early_blight,Tomato___Early_blight,0.7171305,0.03452636,True
+data/data_16/google_0081-29.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.7336157,8.007225e-06,False
+data/data_16/google_0130-18.jpg,Tomato___Early_blight,Tomato___Late_blight,0.74881095,0.002274534,False
+data/data_16/google_0140-21.jpg,Tomato___Early_blight,Tomato___Early_blight,0.81951827,0.0004834226,True
+data/data_16/google_0141-17.jpg,Tomato___Early_blight,Tomato___Early_blight,0.3265162,0.00450695,True
+data/data_16/google_0143-32.jpg,Tomato___Early_blight,Tomato___Early_blight,0.77730155,0.0023165792,True
+data/data_16/google_0144-24.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.574685,0.00041368112,False
+data/data_16/google_0149-30.jpg,Tomato___Early_blight,Tomato___Early_blight,0.5180934,0.02839352,True
+data/data_16/google_0158-20.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.6210784,0.013127946,False
+data/data_16/google_0159-23.jpg,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.81086135,0.0038965216,False
+data/data_16/google_0160-21.jpg,Tomato___Bacterial_spot,Tomato___Early_blight,0.57400656,0.0018511431,False
+data/data_16/google_0198-16.jpg,Tomato___Early_blight,Tomato___Early_blight,0.59934235,0.0022841953,True
+data/data_16/google_0201-20.jpg,Tomato___Early_blight,Tomato___Late_blight,0.55630857,0.0036832506,False
+data/data_16/google_0224-16.jpg,Tomato___Early_blight,Tomato___Early_blight,0.68517005,0.004297324,True
+data/data_16/google_0249-10.jpg,Tomato___Early_blight,Tomato___Late_blight,0.4956143,0.0018358747,False
+data/data_16/google_0256-17.jpg,Tomato___Early_blight,Tomato___Early_blight,0.46888423,0.00024314605,True
+data/data_16/google_0267-8.jpg,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.72788817,0.00046137336,False
+data/data_16/google_0269-13.jpg,Tomato___Early_blight,Tomato___Early_blight,0.7063737,0.00022702242,True
+data/data_16/google_0270-9.jpg,Tomato___Early_blight,Tomato___Late_blight,0.7897923,0.053895645,False
+data/data_16/google_0273-9.jpg,Tomato___Early_blight,Tomato___Late_blight,0.86423856,4.090268e-05,False
+data/data_16/google_0276-6.jpg,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.68872815,0.0006598488,False
+data/data_16/google_0283-11.jpg,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.7088715,0.0020337582,False
+data/data_16/google_0287-16.jpg,Tomato___Early_blight,Tomato___Early_blight,0.48841617,0.0048635583,True
+data/data_16/google_0292-9.jpg,Tomato___Early_blight,Tomato___Late_blight,0.59153426,0.14461127,False
+data/data_16/google_0310-10.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.615643,0.003645218,False
+data/data_16/google_0319-10.jpg,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.49428722,0.06974302,False
+data/data_16/google_0350-7.jpg,Tomato___Early_blight,Tomato___Late_blight,0.61034054,0.29509234,False
+data/data_16/google_0354-4.jpg,Tomato___Early_blight,Tomato___Early_blight,0.8640664,0.0012188962,True
+data/data_16/google_0395-3.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.79146475,0.0035693636,False
+data/data_16/google_0400-2.jpg,Tomato___Bacterial_spot,Grape___Black_rot,0.82852054,0.00850517,False
+data/data_16/google_0408-4.jpg,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.38909748,0.000113096365,False
+data/data_16/google_0413-4.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.39215994,0.0010575334,False
+data/data_16/google_0415-5.jpg,Tomato___Bacterial_spot,Tomato___Early_blight,0.4667694,0.013995156,False
+data/data_16/google_0421.jpg,Tomato___Bacterial_spot,Potato___Early_blight,0.43159828,0.00052986434,False
+data/data_16/google_0436-4.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.855154,0.0010365089,False
+data/data_16/google_0458-3.jpg,Tomato___Bacterial_spot,Tomato___Early_blight,0.5374387,0.029730562,False
+data/data_16/google_0465-3.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.79278123,0.004777964,False
+data/data_17/10-62.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9247505,0.0026143943,True
+data/data_17/10-64.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.8261995,0.0011505701,False
+data/data_17/103-23.jpg,Tomato___Late_blight,Tomato___Early_blight,0.78511924,0.002762291,False
+data/data_17/107-21.jpg,Tomato___Septoria_leaf_spot,Tomato___Late_blight,0.54176414,0.01947312,False
+data/data_17/12-65.jpg,Tomato___Late_blight,Tomato___Late_blight,0.96631235,0.01821708,True
+data/data_17/125-16.jpg,Tomato___Tomato_mosaic_virus,Tomato___Early_blight,0.36697945,0.021718472,False
+data/data_17/127-17.jpg,Tomato___Tomato_mosaic_virus,Tomato___Early_blight,0.46935382,0.0038086872,False
+data/data_17/129-16.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.8426128,0.004461086,False
+data/data_17/13-64.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.9789067,0.00012953072,False
+data/data_17/136-20.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.74991673,0.0039652623,False
+data/data_17/137-16.jpg,Tomato___Late_blight,Tomato___Early_blight,0.51315916,0.0038022464,False
+data/data_17/142-17.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.5720611,0.019351922,False
+data/data_17/148-16.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.8286647,0.008559648,False
+data/data_17/148-17.jpg,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.5985989,0.0010935051,False
+data/data_17/149-19.jpg,Tomato___Late_blight,Tomato___Early_blight,0.54538184,0.00015129859,False
+data/data_17/151-26.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.5953572,0.0019161386,False
+data/data_17/155-24.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.31626916,0.010749284,False
+data/data_17/159-24.jpg,Tomato___Late_blight,Tomato___Late_blight,0.7376192,0.02116804,True
+data/data_17/168-18.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.79532903,0.014956844,False
+data/data_17/170-28.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.51059705,0.01647225,False
+data/data_17/175-18.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.7529584,0.0002090208,False
+data/data_17/177-23.jpg,Tomato___Late_blight,Tomato___Late_blight,0.82672507,0.022399612,True
+data/data_17/179-20.jpg,Tomato___Late_blight,Tomato___Late_blight,0.47035983,0.11628916,True
+data/data_17/18-64.jpg,Tomato___Septoria_leaf_spot,Tomato___Late_blight,0.5416927,0.0012731546,False
+data/data_17/180-23.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.57517266,0.013116764,False
+data/data_17/181-21.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.75424385,0.015381412,False
+data/data_17/182-25.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9748179,0.0045053135,True
+data/data_17/186-19.jpg,Tomato___Late_blight,Tomato___Late_blight,0.96734613,0.010228791,True
+data/data_17/188-20.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.7591322,0.007494652,False
+data/data_17/19-63.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.7660951,0.0006696953,False
+data/data_17/196-15.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8454214,0.056044172,True
+data/data_17/20-63.jpg,Tomato___Leaf_Mold,Tomato___Early_blight,0.83380884,0.004903865,False
+data/data_17/201-16.jpg,Tomato___Late_blight,Tomato___Early_blight,0.5379906,0.023637524,False
+data/data_17/204-16.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9798763,0.00011345248,True
+data/data_17/207-15.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.5189896,0.0027551423,False
+data/data_17/22-68.jpg,Tomato___Tomato_mosaic_virus,Tomato___Early_blight,0.5576408,0.0016525493,False
+data/data_17/225-11.jpg,Tomato___Leaf_Mold,Tomato___Early_blight,0.66711634,0.0073901312,False
+data/data_17/228-11.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.7302383,0.008986654,False
+data/data_17/23 - Copy.jpg,Tomato___Septoria_leaf_spot,Tomato___Late_blight,0.6646893,0.0062725516,False
+data/data_17/233-19.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8037666,0.0030746236,True
+data/data_17/234-12.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8750485,0.010232147,True
+data/data_17/237-10.jpg,Tomato___Tomato_mosaic_virus,Squash___Powdery_mildew,0.3251804,0.022026995,False
+data/data_17/24-57.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.81870157,0.0053849216,False
+data/data_17/24-58.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.44313854,0.00268058,False
+data/data_17/248-11.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.76242614,0.0014987552,False
+data/data_17/25-52.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.98067445,1.2168556e-05,False
+data/data_17/25-53.jpg,Tomato___Tomato_mosaic_virus,Tomato___Early_blight,0.5571008,0.0009757677,False
+data/data_17/254-10.jpg,Tomato___Leaf_Mold,Tomato___Early_blight,0.7329723,0.0032491486,False
+data/data_17/264-8.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.9450639,0.00026836715,False
+data/data_17/264-9.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.55770093,0.011506047,False
+data/data_17/32-54.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.7537211,0.00978997,False
+data/data_17/33-59.jpg,Tomato___Leaf_Mold,Tomato___Early_blight,0.30270228,0.016032316,False
+data/data_17/34-55.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.45621243,0.00032989704,False
+data/data_17/35-54.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9781919,0.00020480034,True
+data/data_17/39-51.jpg,Tomato___Late_blight,Apple___Apple_scab,0.5736235,0.038296785,False
+data/data_17/47-50.jpg,Tomato___Late_blight,Tomato___Late_blight,0.96507215,0.02377281,True
+data/data_17/48-43.jpg,Tomato___Late_blight,Tomato___Early_blight,0.393387,0.03437731,False
+data/data_17/48-45.jpg,Tomato___Leaf_Mold,Tomato___Early_blight,0.52136,0.00019215887,False
+data/data_17/5-72.jpg,Tomato___Leaf_Mold,Squash___Powdery_mildew,0.4835714,0.06807753,False
+data/data_17/5-73.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.8280795,0.013001643,False
+data/data_17/54-32.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8144314,0.0065965117,True
+data/data_17/55-39.jpg,Tomato___Tomato_mosaic_virus,Tomato___Septoria_leaf_spot,0.47560316,0.008025831,False
+data/data_17/58-43.jpg,Tomato___Late_blight,Tomato___Early_blight,0.632386,0.003843179,False
+data/data_17/58-45.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.6240233,0.013664748,False
+data/data_17/6-68.jpg,Tomato___Late_blight,Tomato___Late_blight,0.97133315,0.004355875,True
+data/data_17/65-44.jpg,Tomato___Late_blight,Tomato___Late_blight,0.69548464,0.0014873585,True
+data/data_17/69 - Copy (3).jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.82563514,0.00021913844,False
+data/data_17/70-36.jpg,Tomato___Late_blight,Tomato___Late_blight,0.45610538,0.0122987,True
+data/data_17/80-28.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.62139535,0.017594272,False
+data/data_17/86-27.jpg,Tomato___Late_blight,Tomato___Late_blight,0.6102143,0.048339847,True
+data/data_17/86-29.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.67812276,0.001291214,False
+data/data_17/89-20.jpg,Tomato___Late_blight,Tomato___Late_blight,0.82095546,0.0005602974,True
+data/data_17/add (15)-2.jpg,Tomato___Late_blight,Tomato___Early_blight,0.95483756,0.0009340162,False
+data/data_17/google_0006-57.jpg,Tomato___Leaf_Mold,Potato___Late_blight,0.51058906,0.006981695,False
+data/data_17/google_0007 - Copy.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.8778927,0.0029748136,False
+data/data_17/google_0007-56.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8144742,0.0042213714,True
+data/data_17/google_0008-51.jpg,Tomato___Late_blight,Tomato___Late_blight,0.61043155,0.0011646382,True
+data/data_17/google_0013-49.jpg,Tomato___Late_blight,Tomato___Late_blight,0.6214612,0.016111443,True
+data/data_17/google_0013-51.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.7754215,0.0029527603,False
+data/data_17/google_0021-43.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.8126823,0.04373177,False
+data/data_17/google_0030-45.jpg,Tomato___Leaf_Mold,Potato___Early_blight,0.6867372,0.0052715624,False
+data/data_17/google_0038-41.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.53338873,2.0367535e-05,False
+data/data_17/google_0045-42.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.8631543,0.010358367,False
+data/data_17/google_0053 - Copy-2.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.86350054,0.002192035,False
+data/data_17/google_0053-38.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.43761253,0.0061242664,False
+data/data_17/google_0056-36.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8785056,0.0007442095,True
+data/data_17/google_0056-38.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.45243698,4.2430465e-06,False
+data/data_17/google_0057-44.jpg,Tomato___Late_blight,Tomato___Late_blight,0.88849413,0.008703341,True
+data/data_17/google_0066 - Copy-2.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.8237045,0.0019605837,False
+data/data_17/google_0066-37.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.89289904,0.010007103,False
+data/data_17/google_0070-30.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.5550814,0.00076646294,False
+data/data_17/google_0076-31.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.9117696,0.020547718,False
+data/data_17/google_0077-33.jpg,Tomato___Late_blight,Tomato___Late_blight,0.77102274,0.024852563,True
+data/data_17/google_0085-37.jpg,Tomato___Late_blight,Tomato___Late_blight,0.6976801,0.010148222,True
+data/data_17/google_0085-38.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.4458506,0.0023720798,False
+data/data_17/google_0095-35.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.455117,0.015374933,False
+data/data_17/google_0105-26.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8056391,0.010936064,True
+data/data_17/google_0105-28.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.7683528,0.0005091177,False
+data/data_17/google_0107-27.jpg,Tomato___Late_blight,Tomato___Early_blight,0.6091967,0.0019775224,False
+data/data_17/google_0107-28.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.5506657,0.13289443,False
+data/data_17/google_0116-23.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.6589818,0.019191753,False
+data/data_17/google_0117-31.jpg,Tomato___Late_blight,Tomato___Late_blight,0.51068777,0.039496575,True
+data/data_17/google_0118-26.jpg,Tomato___Late_blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.51718736,0.0018859174,False
+data/data_17/google_0126-31.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.9742182,0.00011446341,False
+data/data_17/google_0129-31.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.4628317,0.0004596606,False
+data/data_17/google_0131-27.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.42245534,0.043092713,False
+data/data_17/google_0135-28.jpg,Tomato___Late_blight,Tomato___Late_blight,0.93664664,0.00065521087,True
+data/data_17/google_0136-27.jpg,Tomato___Late_blight,Potato___Late_blight,0.9373379,5.114846e-06,False
+data/data_17/google_0143-33.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8523519,0.0004908839,True
+data/data_17/google_0153-26.jpg,Tomato___Leaf_Mold,Corn_(maize)___healthy,0.26798195,0.29811978,False
+data/data_17/google_0157-28.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9091889,0.041990533,True
+data/data_17/google_0157-29.jpg,Tomato___Tomato_mosaic_virus,Tomato___Early_blight,0.7092282,0.002552233,False
+data/data_17/google_0174-24.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.7431467,0.0012990121,False
+data/data_17/google_0176-16.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.9816514,0.0008819972,False
+data/data_17/google_0181-21.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9789131,0.0040881117,True
+data/data_17/google_0185 - Copy (2).jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.7581468,0.0029639774,False
+data/data_17/google_0192-17.jpg,Tomato___Late_blight,Tomato___Late_blight,0.84679174,0.0018473607,True
+data/data_17/google_0195-20.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9789975,0.0047079613,True
+data/data_17/google_0200 - Copy.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.9870569,0.00022413286,False
+data/data_17/google_0200-17.jpg,Tomato___Late_blight,Tomato___Early_blight,0.6411798,0.0005492829,False
+data/data_17/google_0205-14.jpg,Tomato___Late_blight,Tomato___Early_blight,0.7418789,0.002691744,False
+data/data_17/google_0216-20.jpg,Tomato___Late_blight,Tomato___Late_blight,0.58150476,0.007223255,True
+data/data_17/google_0217-10.jpg,Tomato___Late_blight,Tomato___Late_blight,0.69758624,0.1003726,True
+data/data_17/google_0220-11.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.7545143,0.0004862367,False
+data/data_17/google_0228-12.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.7064304,0.00039694383,False
+data/data_17/google_0239-14.jpg,Tomato___Late_blight,Tomato___Late_blight,0.3343976,0.0020206675,True
+data/data_17/google_0244-15.jpg,Tomato___Late_blight,Tomato___Late_blight,0.94848263,0.0003818753,True
+data/data_17/google_0246-16.jpg,Tomato___Late_blight,Tomato___Late_blight,0.82554317,0.0029040263,True
+data/data_17/google_0250-8.jpg,Tomato___Late_blight,Tomato___Late_blight,0.5870684,0.14561093,True
+data/data_17/google_0268-7.jpg,Tomato___Late_blight,Tomato___Late_blight,0.7356324,0.022069065,True
+data/data_17/google_0284-12.jpg,Tomato___Leaf_Mold,Tomato___Early_blight,0.23129316,0.03862936,False
+data/data_17/google_0293-14.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.51440465,0.00015221111,False
+data/data_17/google_0304-8.jpg,Tomato___Leaf_Mold,Tomato___Early_blight,0.7429474,0.008424204,False
+data/data_17/google_0308-11.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.9305276,0.0025420045,False
+data/data_17/google_0362-3.jpg,Tomato___Early_blight,Tomato___Late_blight,0.90662515,9.620312e-05,False
+data/data_18/32-55.jpg,Tomato___Septoria_leaf_spot,Tomato___Late_blight,0.7190097,0.0043258215,False
+data/data_18/83-22.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.41992444,0.0095603075,False
+data/data_18/91-25.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.6560769,0.0030648247,False
+data/data_18/google_0000-64.jpg,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.7855939,1.8334988e-05,True
+data/data_18/google_0004-58.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.57427543,0.00022842242,False
+data/data_18/google_0017-45.jpg,Tomato___Septoria_leaf_spot,Tomato___Late_blight,0.75234514,0.00043725196,False
+data/data_18/google_0030-46.jpg,Tomato___Septoria_leaf_spot,Tomato___Late_blight,0.5484358,0.0044121444,False
+data/data_18/google_0033-42.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.6502047,7.714492e-05,False
+data/data_18/google_0036-40.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.8113358,0.00031450132,False
+data/data_18/google_0039-42.jpg,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.8952112,0.016153632,False
+data/data_18/google_0045-43.jpg,Tomato___Septoria_leaf_spot,Tomato___Late_blight,0.7576203,0.00016636297,False
+data/data_18/google_0050-40.jpg,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.40442124,0.0013769806,False
+data/data_18/google_0053-39.jpg,Tomato___Septoria_leaf_spot,Tomato___Late_blight,0.53804964,8.9859284e-05,False
+data/data_18/google_0072-35.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.35125592,0.001075942,False
+data/data_18/google_0073-33.jpg,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.8966398,0.00038399472,False
+data/data_18/google_0115-22.jpg,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.8931579,0.00013682028,False
+data/data_18/google_0119-29.jpg,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.49474376,0.000857479,False
+data/data_18/google_0139 - Copy-2.jpg,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.3963316,0.0015447772,False
+data/data_18/google_0160-23.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.54941976,0.0070576435,False
+data/data_18/google_0181-22.jpg,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.76058054,0.00014314754,False
+data/data_18/google_0197-22.jpg,Tomato___Septoria_leaf_spot,Tomato___Late_blight,0.57120574,0.01250602,False
+data/data_18/google_0204-16.jpg,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.47138733,0.0124352,False
+data/data_18/google_0222 - Copy.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.37426066,0.025279786,False
+data/data_18/google_0233-15.jpg,Tomato___Septoria_leaf_spot,Apple___Apple_scab,0.31683955,0.03660528,False
+data/data_18/google_0238-14.jpg,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.4570163,0.025914699,False
+data/data_18/google_0258-14.jpg,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.60699403,0.025546208,False
+data/data_18/google_0273 - Copy-2.jpg,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.7876935,0.00037732336,False
+data/data_7/10-25.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.43850455,0.15619804,True
+data/data_7/15-23.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Tomato___Late_blight,0.6722198,0.08960742,False
+data/data_7/17-27.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___healthy,0.95628405,0.9564951,False
+data/data_7/2 - Copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7510921,0.023663856,True
+data/data_7/24-24.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.98898447,0.0024667014,True
+data/data_7/30-18.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9481903,0.047293592,True
+data/data_7/32-19.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6451375,0.014981883,True
+data/data_7/33-22.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.5856025,0.07907531,True
+data/data_7/38-20.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.5846606,0.05507134,True
+data/data_7/42-16.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9691599,0.029667873,True
+data/data_7/45-19.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Tomato___Late_blight,0.27571827,0.25381243,False
+data/data_7/6-30.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.56136435,0.21152669,True
+data/data_7/61 - Copy (2).jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.5370555,0.31442624,True
+data/data_7/65-15.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6048798,0.32753262,True
+data/data_7/68-15.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___healthy,0.8699448,0.8703247,False
+data/data_7/70 - Copy (2)-3.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Tomato___Late_blight,0.5878735,0.007551766,False
+data/data_7/add (5).jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9574056,0.019380387,True
+data/data_7/google_0005-24.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.99795926,0.00041140025,True
+data/data_7/google_0009-19.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9724339,0.023531003,True
+data/data_7/google_0018-17.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___healthy,0.90554965,0.90559196,False
+data/data_7/google_0029-19.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8456911,0.03455185,True
+data/data_7/google_0063-14.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___healthy,0.5466625,0.5477694,False
+data/data_7/google_0077-14.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.93867236,0.02241916,True
+data/data_7/google_0089-13.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.57229406,0.3413619,True
+data/data_7/google_0105-9.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.48615307,0.16075674,True
+data/data_7/google_0106-8.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.754294,0.029719349,True
+data/data_7/google_0123-12.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Tomato___Late_blight,0.45908406,0.04366099,False
+data/data_7/google_0136-13.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Tomato___Late_blight,0.5236289,0.044456482,False
+data/data_7/google_0150-8.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___healthy,0.8379447,0.8379502,False
+data/data_7/google_0168-11.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.93836325,0.059237532,True
+data/data_7/google_0173-10.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Tomato___Late_blight,0.5015172,0.18408693,False
+data/data_7/google_0175-8.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9664896,0.02249456,True
+data/data_7/google_0180-9.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Tomato___Early_blight,0.74748296,0.005452366,False
+data/data_7/google_0195-11.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9884482,0.0044956747,True
+data/data_7/google_0286-6.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___healthy,0.7117838,0.7119579,False
+data/data_0/106.jpg,Apple___healthy,Grape___Black_rot,0.65720946,0.0067080916,False
+data/data_0/111-2.jpg,Apple___healthy,Tomato___Late_blight,0.67995214,0.0041826293,False
+data/data_0/114.jpg,Apple___healthy,Squash___Powdery_mildew,0.31896898,0.0021100438,False
+data/data_0/130.jpg,Apple___healthy,Tomato___Late_blight,0.7706615,0.020167286,False
+data/data_0/132.jpg,Apple___healthy,Tomato___Late_blight,0.81004286,0.038180657,False
+data/data_0/139.jpg,Apple___healthy,Tomato___Late_blight,0.6790228,0.037342645,False
+data/data_0/144-2.jpg,Apple___healthy,Tomato___Late_blight,0.75324804,0.0051802197,False
+data/data_0/159.jpg,Apple___healthy,Tomato___Late_blight,0.95641905,0.0024677573,False
+data/data_0/160.jpg,Apple___healthy,Tomato___Late_blight,0.81354696,0.11398573,False
+data/data_0/161.jpg,Apple___healthy,Tomato___Late_blight,0.81115955,0.025056189,False
+data/data_0/163.jpg,Apple___healthy,Apple___healthy,0.5840858,0.7424189,True
+data/data_0/177.jpg,Apple___healthy,Tomato___Early_blight,0.48840064,0.0025639571,False
+data/data_0/183.jpg,Apple___healthy,Tomato___Late_blight,0.9825816,0.0024899957,False
+data/data_0/188.jpg,Apple___healthy,Tomato___Late_blight,0.8111613,0.001714405,False
+data/data_0/189.jpg,Apple___healthy,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.60151184,0.044287793,False
+data/data_0/192.jpg,Apple___healthy,Tomato___Late_blight,0.6576349,0.12712549,False
+data/data_0/195.jpg,Apple___healthy,Tomato___Late_blight,0.46996024,0.21810633,False
+data/data_0/206.jpg,Apple___healthy,Tomato___Late_blight,0.94317764,0.036141768,False
+data/data_0/217.jpg,Apple___healthy,Tomato___Late_blight,0.72836083,0.1374333,False
+data/data_0/219.jpg,Apple___healthy,Tomato___Late_blight,0.844655,0.009018367,False
+data/data_0/220.jpg,Apple___healthy,Corn_(maize)___healthy,0.7330017,0.7336136,False
+data/data_0/233.jpg,Apple___healthy,Tomato___Late_blight,0.77725524,0.031724572,False
+data/data_0/243.jpg,Apple___healthy,Tomato___Late_blight,0.6501202,0.0044230614,False
+data/data_0/244.jpg,Apple___healthy,Grape___Black_rot,0.30877712,0.05348375,False
+data/data_0/247.jpg,Apple___healthy,Tomato___Early_blight,0.3343134,0.00012408366,False
+data/data_0/248.jpg,Apple___healthy,Tomato___Late_blight,0.8394713,0.0041451342,False
+data/data_0/25.jpg,Apple___healthy,Tomato___Late_blight,0.75881135,0.21547009,False
+data/data_0/260.jpg,Apple___healthy,Tomato___Early_blight,0.5465097,0.002975269,False
+data/data_0/263.jpg,Apple___healthy,Tomato___Late_blight,0.70784545,0.0306721,False
+data/data_0/266.jpg,Apple___healthy,Tomato___Late_blight,0.742092,0.0003759147,False
+data/data_0/274.jpg,Apple___healthy,Tomato___Late_blight,0.9436065,0.002200443,False
+data/data_0/278.jpg,Apple___healthy,Tomato___Late_blight,0.3910513,0.19473472,False
+data/data_0/28-2.jpg,Apple___healthy,Tomato___Late_blight,0.59138155,0.0043657282,False
+data/data_0/280.jpg,Apple___healthy,Tomato___Late_blight,0.6951738,0.0013165374,False
+data/data_0/288.jpg,Apple___healthy,Tomato___Late_blight,0.5394532,0.0019654746,False
+data/data_0/292.jpg,Apple___healthy,Tomato___Late_blight,0.5086575,0.009493545,False
+data/data_0/294.jpg,Apple___healthy,Tomato___Late_blight,0.90553975,0.0016828723,False
+data/data_0/303.jpg,Apple___healthy,Tomato___Late_blight,0.9835781,0.0015660881,False
+data/data_0/318.jpg,Apple___healthy,Tomato___Late_blight,0.99572265,0.00029136022,False
+data/data_0/320.jpg,Apple___healthy,Tomato___Late_blight,0.88625926,0.017336762,False
+data/data_0/324.jpg,Apple___healthy,Tomato___Late_blight,0.70408946,0.032619983,False
+data/data_0/335.jpg,Apple___healthy,Tomato___Late_blight,0.7450168,0.0037169477,False
+data/data_0/45.jpg,Apple___healthy,Tomato___Late_blight,0.66038483,0.0006872726,False
+data/data_0/5-2.jpg,Apple___healthy,Apple___healthy,0.4305288,0.7334066,True
+data/data_0/54.jpg,Apple___healthy,Tomato___Late_blight,0.5296651,0.08347578,False
+data/data_0/58-2.jpg,Apple___healthy,Tomato___Late_blight,0.82081753,0.009451104,False
+data/data_0/61-2.jpg,Apple___healthy,Tomato___Early_blight,0.7143939,0.012166889,False
+data/data_0/71.jpg,Apple___healthy,Grape___Black_rot,0.4884935,0.010556175,False
+data/data_0/85.jpg,Apple___healthy,Tomato___Late_blight,0.5961976,0.00088681444,False
+data/data_0/google_0001-2.jpg,Apple___healthy,Tomato___Late_blight,0.8385263,0.014688852,False
+data/data_0/google_0007.jpg,Apple___healthy,Tomato___Late_blight,0.92323905,0.021246608,False
+data/data_0/google_0029-2.jpg,Apple___healthy,Potato___healthy,0.6264364,0.8371793,False
+data/data_0/google_0038.jpg,Apple___healthy,Apple___healthy,0.40870413,0.5892295,True
+data/data_0/google_0094.jpg,Apple___healthy,Potato___Late_blight,0.28572547,0.16182105,False
+data/data_0/google_0110.jpg,Apple___healthy,Tomato___Late_blight,0.8920332,0.014953272,False
+data/data_0/google_0151.jpg,Apple___healthy,Tomato___Late_blight,0.43231437,0.23257564,False
+data/data_0/google_0158-2.jpg,Apple___healthy,Tomato___Late_blight,0.3586701,0.14137329,False
+data/data_0/google_0201.jpg,Apple___healthy,Apple___Apple_scab,0.38676018,0.16796601,False
+data/data_0/google_0224.jpg,Apple___healthy,Tomato___Late_blight,0.87760836,0.024905046,False
+data/data_0/google_0250.jpg,Apple___healthy,Tomato___Early_blight,0.50748575,0.008898196,False
+data/data_0/google_0350.jpg,Apple___healthy,Apple___healthy,0.72401094,0.80753744,True
+data/data_0/google_0426.jpg,Apple___healthy,Grape___Black_rot,0.36873442,0.067102596,False
+data/data_0/google_0437.jpg,Apple___healthy,Tomato___Late_blight,0.94517803,0.026178313,False
+data/data_0/google_0497.jpg,Apple___healthy,Tomato___Late_blight,0.87418807,0.0050658896,False
+data/data_0/google_0521.jpg,Apple___healthy,Tomato___Late_blight,0.9275555,0.0020265467,False
+data/data_0/google_0529.jpg,Apple___healthy,Tomato___Late_blight,0.84996843,0.0076659485,False
+data/data_0/google_0557.jpg,Apple___healthy,Tomato___Late_blight,0.7120566,0.020269597,False
+data/data_0/google_0570.jpg,Apple___healthy,Tomato___Late_blight,0.73664296,0.003273029,False
+data/data_0/google_0573.jpg,Apple___healthy,Tomato___Late_blight,0.80351746,0.00805499,False
+data/data_0/google_0581.jpg,Apple___healthy,Tomato___Late_blight,0.89150286,0.062303845,False
+data/data_11/101-16.jpg,Grape___healthy,Tomato___Early_blight,0.5852602,0.0064077238,False
+data/data_11/105-15.jpg,Grape___healthy,Tomato___Late_blight,0.64266574,0.07442991,False
+data/data_11/107-15.jpg,Grape___healthy,Tomato___Late_blight,0.7457459,0.037409388,False
+data/data_11/111-10.jpg,Grape___healthy,Tomato___Late_blight,0.9641111,0.0033829368,False
+data/data_11/112-12.jpg,Grape___healthy,Tomato___Late_blight,0.70651245,0.07535466,False
+data/data_11/129-9.jpg,Grape___healthy,Grape___healthy,0.42608365,0.42678738,True
+data/data_11/131-14.jpg,Grape___healthy,Tomato___Late_blight,0.8783169,0.06474052,False
+data/data_11/141-13.jpg,Grape___healthy,Tomato___Late_blight,0.56031096,0.10509777,False
+data/data_11/150-16.jpg,Grape___healthy,Tomato___Late_blight,0.92504585,0.006753824,False
+data/data_11/163-12.jpg,Grape___healthy,Tomato___Late_blight,0.9204547,0.00871136,False
+data/data_11/164-11.jpg,Grape___healthy,Grape___Black_rot,0.5524367,0.009707084,False
+data/data_11/168-13.jpg,Grape___healthy,Tomato___Late_blight,0.30055502,0.042901732,False
+data/data_11/169-13.jpg,Grape___healthy,Tomato___Late_blight,0.98222107,0.0042507155,False
+data/data_11/171-17.jpg,Grape___healthy,Tomato___Late_blight,0.90191764,0.010334236,False
+data/data_11/173-14.jpg,Grape___healthy,Tomato___Septoria_leaf_spot,0.52945197,0.0869613,False
+data/data_11/18-39.jpg,Grape___healthy,Tomato___Late_blight,0.9112719,0.004749842,False
+data/data_11/25-33.jpg,Grape___healthy,Tomato___Late_blight,0.53740215,0.2272355,False
+data/data_11/45-30.jpg,Grape___healthy,Tomato___Septoria_leaf_spot,0.4733215,0.12955302,False
+data/data_11/55-28.jpg,Grape___healthy,Tomato___Late_blight,0.8746409,0.004812167,False
+data/data_11/58-31.jpg,Grape___healthy,Tomato___Late_blight,0.70762056,0.0016078913,False
+data/data_11/63-24.jpg,Grape___healthy,Grape___Black_rot,0.44577134,0.15328754,False
+data/data_11/67-23.jpg,Grape___healthy,Tomato___Late_blight,0.70812196,0.019692479,False
+data/data_11/70-25.jpg,Grape___healthy,Tomato___Late_blight,0.52120227,0.091538705,False
+data/data_11/76-25.jpg,Grape___healthy,Tomato___Late_blight,0.56783074,0.0069099474,False
+data/data_11/84-12.jpg,Grape___healthy,Tomato___Late_blight,0.8831234,0.002988524,False
+data/data_11/88-16.jpg,Grape___healthy,Grape___Black_rot,0.94800925,0.00047095027,False
+data/data_11/9-39.jpg,Grape___healthy,Tomato___Late_blight,0.4322105,0.020554751,False
+data/data_11/google_0010-33.jpg,Grape___healthy,Tomato___Late_blight,0.9234214,0.0026062692,False
+data/data_11/google_0024-36.jpg,Grape___healthy,Tomato___Late_blight,0.3266207,0.27885607,False
+data/data_11/google_0044-25.jpg,Grape___healthy,Tomato___Late_blight,0.9182869,0.006066244,False
+data/data_11/google_0151-14.jpg,Grape___healthy,Grape___healthy,0.67020226,0.69261837,True
+data/data_11/google_0192-11.jpg,Grape___healthy,Tomato___Late_blight,0.60814655,0.03620156,False
+data/data_11/google_0325-6.jpg,Grape___healthy,Tomato___Late_blight,0.7402583,0.008803479,False
+data/data_13/12-53.jpg,Potato___healthy,Tomato___Late_blight,0.82626337,0.009809305,False
+data/data_13/21-51.jpg,Potato___healthy,Tomato___Late_blight,0.9205184,0.015682578,False
+data/data_13/22-53.jpg,Potato___healthy,Tomato___Late_blight,0.9043674,0.005024597,False
+data/data_13/26-39.jpg,Potato___healthy,Tomato___Late_blight,0.8830021,0.0031259141,False
+data/data_13/30-42.jpg,Potato___healthy,Tomato___Late_blight,0.8090171,0.015787488,False
+data/data_13/43-35.jpg,Potato___healthy,Tomato___Early_blight,0.8827067,0.002327658,False
+data/data_13/46-36.jpg,Potato___healthy,Tomato___Late_blight,0.6153459,0.008911735,False
+data/data_13/48-33.jpg,Potato___healthy,Tomato___Late_blight,0.8461281,0.0027782132,False
+data/data_13/5-58.jpg,Potato___healthy,Tomato___Late_blight,0.76113117,0.030036137,False
+data/data_13/65-35.jpg,Potato___healthy,Tomato___Late_blight,0.50459164,0.012981209,False
+data/data_13/66-36.jpg,Potato___healthy,Tomato___Late_blight,0.9351215,0.0026881634,False
+data/data_13/71-27.jpg,Potato___healthy,Tomato___Late_blight,0.6435167,0.03785055,False
+data/data_13/73-24.jpg,Potato___healthy,Tomato___Late_blight,0.8702862,0.040445257,False
+data/data_13/82-23.jpg,Potato___healthy,Tomato___Late_blight,0.7799168,0.0067209825,False
+data/data_13/92-21.jpg,Potato___healthy,Tomato___Late_blight,0.706641,0.026014445,False
+data/data_13/google_0001-54.jpg,Potato___healthy,Tomato___Late_blight,0.38111803,0.011760433,False
+data/data_13/google_0003-56.jpg,Potato___healthy,Tomato___Late_blight,0.6189514,0.0038450926,False
+data/data_13/google_0005-45.jpg,Potato___healthy,Tomato___Late_blight,0.74284834,0.028831176,False
+data/data_13/google_0006-49.jpg,Potato___healthy,Tomato___Early_blight,0.39788565,0.007868901,False
+data/data_13/google_0046-33.jpg,Potato___healthy,Tomato___Late_blight,0.9267209,0.0051097134,False
+data/data_13/google_0056-31.jpg,Potato___healthy,Tomato___Late_blight,0.54165363,0.028539795,False
+data/data_13/google_0070-22.jpg,Potato___healthy,Tomato___Late_blight,0.67691785,0.063078955,False
+data/data_13/google_0082-25.jpg,Potato___healthy,Tomato___Late_blight,0.7499213,0.015230108,False
+data/data_13/google_0099-23.jpg,Potato___healthy,Tomato___Late_blight,0.8550044,0.00018193477,False
+data/data_13/google_0110-26.jpg,Potato___healthy,Tomato___Late_blight,0.45989892,0.011078631,False
+data/data_13/google_0116-18.jpg,Potato___healthy,Tomato___Late_blight,0.80760306,0.004876621,False
+data/data_13/google_0149-26.jpg,Potato___healthy,Tomato___Late_blight,0.9206346,0.0043074256,False
+data/data_14/google_0196-20.jpg,Potato___healthy,Tomato___Late_blight,0.9674777,0.0019325234,False
+data/data_14/google_0216-18.jpg,Potato___healthy,Tomato___Late_blight,0.81637967,0.016570486,False
+data/data_14/google_0229-16.jpg,Potato___healthy,Tomato___Late_blight,0.46674937,0.006718904,False
+data/data_14/google_0298-11.jpg,Potato___healthy,Tomato___Late_blight,0.86615276,0.0044242325,False
+data/data_14/google_0308-8.jpg,Potato___healthy,Tomato___Late_blight,0.54991436,0.0014098107,False
+data/data_14/google_0322-7.jpg,Potato___healthy,Tomato___Late_blight,0.9090173,0.020976365,False
+data/data_14/google_0328-5.jpg,Potato___healthy,Tomato___Late_blight,0.93242574,0.005652662,False
+data/data_14/google_0374-4.jpg,Potato___healthy,Tomato___Late_blight,0.7382771,0.010023231,False
+data/data_14/google_0376-5.jpg,Potato___healthy,Tomato___Late_blight,0.67989445,0.0015869865,False
+data/data_14/google_0418-2.jpg,Potato___healthy,Tomato___Late_blight,0.76005405,0.0075794295,False
+data/data_14/google_0473.jpg,Potato___healthy,Tomato___Late_blight,0.64065903,0.0025539796,False
+data/data_14/google_0499.jpg,Potato___healthy,Tomato___Late_blight,0.9890894,4.175707e-05,False
+data/data_14/google_0512-2.jpg,Potato___healthy,Tomato___Late_blight,0.68510926,0.024483146,False
+data/data_14/google_0572.jpg,Potato___healthy,Tomato___Late_blight,0.95986253,0.00067492423,False
+data/data_14/google_0632.jpg,Potato___healthy,Tomato___Late_blight,0.7926375,0.0072302376,False
+data/data_14/google_0650.jpg,Potato___healthy,Tomato___Late_blight,0.80346406,0.08110895,False
+data/data_14/google_0662.jpg,Potato___healthy,Squash___Powdery_mildew,0.62245595,0.04391158,False
+data/data_14/google_0681.jpg,Potato___healthy,Tomato___Late_blight,0.9927193,0.002222014,False
+data/data_17/104-25.jpg,Tomato___healthy,Tomato___Late_blight,0.9374037,0.0014476004,False
+data/data_17/138-16.jpg,Tomato___healthy,Tomato___Late_blight,0.7164882,0.0010345333,False
+data/data_17/15-61.jpg,Tomato___healthy,Tomato___Late_blight,0.42592472,0.015574581,False
+data/data_17/151-24.jpg,Tomato___healthy,Tomato___Late_blight,0.7497161,0.0018792008,False
+data/data_17/152-23.jpg,Tomato___healthy,Tomato___Early_blight,0.72977036,0.0019489578,False
+data/data_17/20-62.jpg,Tomato___healthy,Tomato___Late_blight,0.84238356,0.009531478,False
+data/data_17/29-51.jpg,Tomato___healthy,Tomato___Late_blight,0.73609126,0.06870627,False
+data/data_17/3-71.jpg,Tomato___healthy,Tomato___Late_blight,0.87938786,0.0011799013,False
+data/data_17/32-52.jpg,Tomato___healthy,Tomato___Late_blight,0.4674417,0.02720945,False
+data/data_17/41-54.jpg,Tomato___healthy,Tomato___Late_blight,0.8889108,0.0069296984,False
+data/data_17/54-33.jpg,Tomato___healthy,Tomato___Late_blight,0.6927405,0.18114012,False
+data/data_17/56-43.jpg,Tomato___healthy,Tomato___Early_blight,0.587895,0.0026002715,False
+data/data_17/57-35.jpg,Tomato___healthy,Tomato___Late_blight,0.8338625,0.008021317,False
+data/data_17/82-29.jpg,Tomato___healthy,Tomato___Late_blight,0.84410685,0.0076802894,False
+data/data_17/9-64.jpg,Tomato___healthy,Tomato___Late_blight,0.68490857,0.08522732,False
+data/data_17/90-22.jpg,Tomato___healthy,Tomato___Late_blight,0.9835845,0.00046670344,False
+data/data_17/google_0007-57.jpg,Tomato___healthy,Tomato___Late_blight,0.8471915,0.05676177,False
+data/data_17/google_0056-37.jpg,Tomato___healthy,Tomato___Late_blight,0.86155814,0.009800783,False
+data/data_17/google_0071-39.jpg,Tomato___healthy,Tomato___Late_blight,0.98203605,0.000903884,False
+data/data_17/google_0086-28.jpg,Tomato___healthy,Tomato___Early_blight,0.65125906,0.0009869721,False
+data/data_17/google_0095-34.jpg,Tomato___healthy,Tomato___Early_blight,0.7262977,0.0092121875,False
+data/data_17/google_0105-27.jpg,Tomato___healthy,Tomato___Late_blight,0.9547475,3.154298e-05,False
+data/data_17/google_0124-37.jpg,Tomato___healthy,Tomato___Late_blight,0.91081774,0.004048417,False
+data/data_17/google_0202-22.jpg,Tomato___healthy,Grape___Black_rot,0.6518673,0.00067223725,False
+data/data_17/google_0279-11.jpg,Tomato___healthy,Tomato___Late_blight,0.9156801,0.06603159,False
+data/data_17/google_0320-7.jpg,Tomato___healthy,Tomato___Late_blight,0.82221854,0.03747674,False
+data/data_17/google_0346-5.jpg,Tomato___healthy,Grape___Black_rot,0.3731641,0.008277616,False
+data/data_17/google_0349-8.jpg,Tomato___healthy,Tomato___Late_blight,0.7147819,0.011234998,False
+data/data_17/google_0417-3.jpg,Tomato___healthy,Tomato___Late_blight,0.8739217,0.106843635,False
+data/data_17/google_0435-2.jpg,Tomato___healthy,Tomato___Late_blight,0.98173803,0.0056954357,False
+data/data_17/google_0443-6.jpg,Tomato___healthy,Tomato___Late_blight,0.9626182,0.0011933289,False
+data/data_17/google_0448-2.jpg,Tomato___healthy,Tomato___Late_blight,0.8798814,0.024675163,False
+data/data_17/google_0503-5.jpg,Tomato___healthy,Tomato___Late_blight,0.8425394,0.03430867,False
+data/data_17/google_0530-2.jpg,Tomato___healthy,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.67227876,0.000320379,False
+data/data_7/1-26.jpg,Corn_(maize)___healthy,Tomato___Late_blight,0.58323747,0.35426348,False
+data/data_7/10-26.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.99650997,0.996511,True
+data/data_7/12-27.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.5096922,0.50972027,True
+data/data_7/14-26.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.9974909,0.9974921,True
+data/data_7/2-29.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.9821712,0.98217154,True
+data/data_7/32-20.jpg,Corn_(maize)___healthy,Tomato___Late_blight,0.89433134,0.050052863,False
+data/data_7/34 - Copy (3).jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.7235126,0.7236048,True
+data/data_7/38-21.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.8875588,0.887559,True
+data/data_7/46-19.jpg,Corn_(maize)___healthy,Tomato___Late_blight,0.62717545,0.3614298,False
+data/data_7/47-20.jpg,Corn_(maize)___healthy,Tomato___Late_blight,0.27909645,0.13449878,False
+data/data_7/48-17.jpg,Corn_(maize)___healthy,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.70829666,0.030839076,False
+data/data_7/66-18.jpg,Corn_(maize)___healthy,Tomato___Late_blight,0.6619047,0.27613372,False
+data/data_7/72-13.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.5722965,0.57231,True
+data/data_7/75-15.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.9542914,0.95441896,True
+data/data_7/google_0002-28.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.7063688,0.7069269,True
+data/data_7/google_0004-24.jpg,Corn_(maize)___healthy,Tomato___Early_blight,0.50363743,0.034026884,False
+data/data_7/google_0011-25.jpg,Corn_(maize)___healthy,Tomato___Late_blight,0.9469773,0.035902467,False
+data/data_7/google_0012-28.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.8867545,0.8867621,True
+data/data_7/google_0014-23.jpg,Corn_(maize)___healthy,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7066219,0.16650823,False
+data/data_7/google_0053-17.jpg,Corn_(maize)___healthy,Tomato___Late_blight,0.8797645,0.055318426,False
+data/data_7/google_0055-17.jpg,Corn_(maize)___healthy,Tomato___Late_blight,0.64015895,0.34220546,False
+data/data_7/google_0144-13.jpg,Corn_(maize)___healthy,Tomato___Late_blight,0.5578624,0.15747741,False
+data/data_7/google_0150-9.jpg,Corn_(maize)___healthy,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.37878,0.062376473,False
+data/data_7/google_0188-8.jpg,Corn_(maize)___healthy,Corn_(maize)___healthy,0.5305988,0.5312084,True
+data/data_7/google_0244-8.jpg,Corn_(maize)___healthy,Tomato___Late_blight,0.9613914,0.008041631,False
+data/data_7/google_0293-5.jpg,Corn_(maize)___healthy,Tomato___Late_blight,0.8367392,0.13244162,False
+data/data_7/google_0389-4.jpg,Corn_(maize)___healthy,Tomato___Late_blight,0.33693373,0.25401112,False
+data/data_7/google_0432-2.jpg,Corn_(maize)___healthy,Tomato___Early_blight,0.43386447,0.1129058,False
+data/data_7/google_0571-2.jpg,Corn_(maize)___healthy,Tomato___Leaf_Mold,0.78776103,0.028301675,False
+data/data_7/google_0595.jpg,Corn_(maize)___healthy,Tomato___Late_blight,0.6290544,0.008640922,False
