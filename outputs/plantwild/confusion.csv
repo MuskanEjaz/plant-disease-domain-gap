@@ -1,0 +1,13 @@
+,Apple___Apple_scab,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Grape___Black_rot,Potato___Early_blight,Potato___Late_blight,Squash___Powdery_mildew,Tomato___Bacterial_spot,Tomato___Early_blight,Tomato___Late_blight,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,Tomato___Tomato_mosaic_virus
+Apple___Apple_scab,1,0,5,11,4,0,0,2,33,0,0,0
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0,24,0,0,0,0,0,1,10,0,0,0
+Grape___Black_rot,0,0,7,0,0,0,1,5,25,0,0,0
+Potato___Early_blight,0,0,0,11,3,0,0,3,19,0,0,0
+Potato___Late_blight,0,0,0,1,7,0,0,5,30,0,0,0
+Squash___Powdery_mildew,1,0,3,1,0,21,1,5,22,0,0,0
+Tomato___Bacterial_spot,0,1,4,5,0,0,0,8,24,0,6,0
+Tomato___Early_blight,0,1,0,0,0,1,1,13,38,1,4,0
+Tomato___Late_blight,0,0,0,0,1,0,0,5,48,0,0,0
+Tomato___Leaf_Mold,0,0,0,1,4,1,0,4,29,0,0,0
+Tomato___Septoria_leaf_spot,0,0,0,13,0,0,0,5,14,0,1,0
+Tomato___Tomato_mosaic_virus,0,0,0,0,0,1,0,3,29,0,2,0

@@ -1,0 +1,100 @@
+path,label,predicted,correct,raw_confidence,lab_scaled_confidence,field_scaled_confidence
+/content/PlantDoc/test/Apple Scab Leaf/052609%20Hartman%20Crabapple%20scab%20single%20leaf.JPG.jpg,Apple___Apple_scab,Apple___Apple_scab,True,0.65409064,0.82978886,0.21362224
+/content/PlantDoc/test/Apple Scab Leaf/1b321015-6e33-4f18-aade-888f4383fe92.jpeg.jpg,Apple___Apple_scab,Potato___Late_blight,False,0.99530435,0.9997521,0.5129637
+/content/PlantDoc/test/Apple Scab Leaf/28-500x375.jpg,Apple___Apple_scab,Tomato___Late_blight,False,0.9423602,0.99064726,0.3381172
+/content/PlantDoc/test/Apple Scab Leaf/816.jpg,Apple___Apple_scab,Tomato___Septoria_leaf_spot,False,0.40918595,0.4650068,0.17993897
+/content/PlantDoc/test/Apple Scab Leaf/apple%20scab%20leaf.jpg,Apple___Apple_scab,Potato___Early_blight,False,0.99517596,0.9997068,0.529026
+/content/PlantDoc/test/Apple Scab Leaf/apple%20scabnew.jpg,Apple___Apple_scab,Tomato___Late_blight,False,0.50870323,0.574414,0.22946872
+/content/PlantDoc/test/Apple Scab Leaf/apple-scab-5366820.jpg,Apple___Apple_scab,Tomato___Late_blight,False,0.8378395,0.9514842,0.2770097
+/content/PlantDoc/test/Apple Scab Leaf/apples_apple-scab_01_zoom.jpg,Apple___Apple_scab,Potato___Early_blight,False,0.35104233,0.43971682,0.17524838
+/content/PlantDoc/test/Apple Scab Leaf/apples_apple-scab_02_thm.jpg,Apple___Apple_scab,Potato___Early_blight,False,0.9514286,0.9902187,0.36387402
+/content/PlantDoc/test/Apple Scab Leaf/apples_apple-scab_10_zoom.jpg,Apple___Apple_scab,Apple___Apple_scab,True,0.2339864,0.26993293,0.13592443
+/content/PlantDoc/test/Corn Gray leaf spot/IMG_42231.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,True,0.8362629,0.9443199,0.28706756
+/content/PlantDoc/test/Corn Gray leaf spot/rsz0803Figure6.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,True,0.8850347,0.95866835,0.3234181
+"/content/PlantDoc/test/Corn Gray leaf spot/show_picture.asp?id=aaaaaaaaaaogcqq&w2=420&h2=378&clip=center,420,378&meta=0.jpg",Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,True,0.7473558,0.89382845,0.23982908
+/content/PlantDoc/test/Corn Gray leaf spot/strom5.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,True,0.9979633,0.9999113,0.5655348
+/content/PlantDoc/test/Potato leaf early blight/3023.jpg,Potato___Early_blight,Tomato___Late_blight,False,0.8348333,0.95168746,0.25593913
+/content/PlantDoc/test/Potato leaf early blight/backus-056-potato-blight.jpg,Potato___Early_blight,Tomato___Late_blight,False,0.7806801,0.91654825,0.2887257
+/content/PlantDoc/test/Potato leaf early blight/early-blight-alternaria-alternata-leaf-spotting-on-potato-leaf-X91XJE.jpg,Potato___Early_blight,Potato___Early_blight,True,0.8649381,0.9368101,0.4065244
+/content/PlantDoc/test/Potato leaf early blight/early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-AXK6AY.jpg,Potato___Early_blight,Tomato___Late_blight,False,0.738345,0.88199836,0.25528032
+/content/PlantDoc/test/Potato leaf early blight/earlyblightpotato.jpg,Potato___Early_blight,Tomato___Late_blight,False,0.968362,0.9951845,0.40930808
+/content/PlantDoc/test/Potato leaf early blight/potato-blight-phytophthora-infestans-close-up-of-upper-surface-of-BMMRXC.jpg,Potato___Early_blight,Tomato___Late_blight,False,0.5841206,0.7068689,0.22976372
+/content/PlantDoc/test/Potato leaf early blight/potato-early-blight-alternaria-alternata-lesion-on-a-potato-leaf-a1w1em.jpg,Potato___Early_blight,Tomato___Septoria_leaf_spot,False,0.5961655,0.7051791,0.23831874
+/content/PlantDoc/test/Potato leaf early blight/potatobd001.jpg,Potato___Early_blight,Tomato___Late_blight,False,0.88106406,0.9731322,0.27241287
+/content/PlantDoc/test/Potato leaf late blight/1421_0.jpeg?itok=FMtmgePj.jpg,Potato___Late_blight,Potato___Late_blight,True,0.9247814,0.9773393,0.43694717
+/content/PlantDoc/test/Potato leaf late blight/20090710-lateblight.jpg,Potato___Late_blight,Tomato___Late_blight,False,0.9672171,0.9953839,0.3800794
+/content/PlantDoc/test/Potato leaf late blight/2540_600.jpg,Potato___Late_blight,Tomato___Late_blight,False,0.68917036,0.7832666,0.29430613
+/content/PlantDoc/test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg,Potato___Late_blight,Tomato___Late_blight,False,0.99270624,0.9995003,0.48636085
+/content/PlantDoc/test/Potato leaf late blight/B2750109-Late_blight_on_a_potato_plant-SPL.jpg,Potato___Late_blight,Tomato___Late_blight,False,0.89620847,0.9745122,0.31243706
+/content/PlantDoc/test/Potato leaf late blight/LateBlight04.jpg,Potato___Late_blight,Tomato___Late_blight,False,0.61238784,0.7578025,0.23292537
+/content/PlantDoc/test/Potato leaf late blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,Potato___Late_blight,Tomato___Late_blight,False,0.9341109,0.9831093,0.39329597
+/content/PlantDoc/test/Potato leaf late blight/potato-late-blight.jpg,Potato___Late_blight,Tomato___Late_blight,False,0.99054515,0.99883646,0.5715698
+/content/PlantDoc/test/Squash Powdery mildew leaf/Powdery-Mildew-on-squash.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,True,0.39058864,0.44955176,0.19640245
+/content/PlantDoc/test/Squash Powdery mildew leaf/powdery-mildew-erysiphe-plantani-on-young-sycamore-leaves-b774tm.jpg,Squash___Powdery_mildew,Tomato___Late_blight,False,0.67979586,0.8146071,0.2316586
+/content/PlantDoc/test/Squash Powdery mildew leaf/powdery-mildew-on-pumpkin-leaves-close-up-2.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,True,0.878122,0.97011316,0.2769369
+/content/PlantDoc/test/Squash Powdery mildew leaf/powdery-mildew-sphaerotheca-fuliginea-infection-on-pumpkin-leaves-ajdkkx.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,True,0.42660144,0.5164554,0.18488212
+/content/PlantDoc/test/Squash Powdery mildew leaf/squash-leave-w-powd-mild.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,True,0.49650654,0.6559405,0.19832072
+/content/PlantDoc/test/Squash Powdery mildew leaf/surface.jpg,Squash___Powdery_mildew,Tomato___Late_blight,False,0.696889,0.8570793,0.21853828
+/content/PlantDoc/test/Tomato Early blight leaf/039b47d574bc4bb8a14259a1cd96a741.jpg,Tomato___Early_blight,Tomato___Late_blight,False,0.48122394,0.54859215,0.21094385
+/content/PlantDoc/test/Tomato Early blight leaf/100983448.jpg,Tomato___Early_blight,Tomato___Late_blight,False,0.6060968,0.66843677,0.2881911
+/content/PlantDoc/test/Tomato Early blight leaf/1234080-Early-Blight.jpg,Tomato___Early_blight,Tomato___Late_blight,False,0.8985403,0.9749262,0.30786657
+/content/PlantDoc/test/Tomato Early blight leaf/Shoemaker_7068.JPG.jpg,Tomato___Early_blight,Tomato___Late_blight,False,0.5892214,0.69493777,0.24214078
+/content/PlantDoc/test/Tomato Early blight leaf/bugs-and-blight-061.jpg,Tomato___Early_blight,Tomato___Late_blight,False,0.84347653,0.94463974,0.28549007
+/content/PlantDoc/test/Tomato Early blight leaf/dscn3175.jpg,Tomato___Early_blight,Tomato___Early_blight,True,0.71297795,0.83139634,0.28229624
+/content/PlantDoc/test/Tomato Early blight leaf/early_blight1-150x150.jpg,Tomato___Early_blight,Tomato___Early_blight,True,0.7157821,0.8218422,0.2856165
+/content/PlantDoc/test/Tomato Early blight leaf/earlyblight21_.jpg,Tomato___Early_blight,Tomato___Late_blight,False,0.97493875,0.9966798,0.39060357
+/content/PlantDoc/test/Tomato Early blight leaf/tomato_early-blight_01_zoom.jpg,Tomato___Early_blight,Tomato___Early_blight,True,0.4995488,0.5557227,0.2178045
+/content/PlantDoc/test/Tomato Septoria leaf spot/0.jpg,Tomato___Septoria_leaf_spot,Tomato___Late_blight,False,0.75298434,0.87289596,0.27627036
+/content/PlantDoc/test/Tomato Septoria leaf spot/2STEM.jpg,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,True,0.5713726,0.700692,0.22994614
+/content/PlantDoc/test/Tomato Septoria leaf spot/2septoria-tomato.jpg,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,True,0.48388398,0.4976106,0.26357308
+/content/PlantDoc/test/Tomato Septoria leaf spot/55830b60a7cf2.image.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,False,0.42665413,0.5190515,0.20451598
+/content/PlantDoc/test/Tomato Septoria leaf spot/6134794031202304.jpeg.jpg,Tomato___Septoria_leaf_spot,Tomato___Late_blight,False,0.30664238,0.3630381,0.15969019
+/content/PlantDoc/test/Tomato Septoria leaf spot/636227737977191231-septoria-leaf-spot-VT.jpg,Tomato___Septoria_leaf_spot,Tomato___Late_blight,False,0.48430207,0.5047814,0.23443227
+/content/PlantDoc/test/Tomato Septoria leaf spot/6447731_orig.jpg,Tomato___Septoria_leaf_spot,Potato___Early_blight,False,0.27236012,0.36237955,0.13238157
+/content/PlantDoc/test/Tomato Septoria leaf spot/7-17-Photo3_Septoria-MARY.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,False,0.7461674,0.8949696,0.22539614
+/content/PlantDoc/test/Tomato Septoria leaf spot/RARZ4.jpg,Tomato___Septoria_leaf_spot,Tomato___Late_blight,False,0.40665457,0.51714396,0.16834581
+/content/PlantDoc/test/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg,Tomato___Septoria_leaf_spot,Tomato___Late_blight,False,0.43944207,0.5594501,0.18664744
+/content/PlantDoc/test/Tomato Septoria leaf spot/sept4disease-019.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,False,0.49740747,0.64442694,0.22074556
+/content/PlantDoc/test/Tomato leaf bacterial spot/%2320+Bacterial+Spot+and+Speck.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,False,0.8854474,0.9702003,0.2947075
+/content/PlantDoc/test/Tomato leaf bacterial spot/07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,False,0.9591953,0.99110353,0.39332634
+/content/PlantDoc/test/Tomato leaf bacterial spot/Bacterial_spots563.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,False,0.4730947,0.58926636,0.205157
+/content/PlantDoc/test/Tomato leaf bacterial spot/Tom_Bact3.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,False,0.7361674,0.9090235,0.21359064
+/content/PlantDoc/test/Tomato leaf bacterial spot/Tom_Bact7.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,False,0.84647536,0.9437547,0.3317952
+/content/PlantDoc/test/Tomato leaf bacterial spot/Tomato%2BBacterial%2BSpot%2Bon%2BLeaves.jpg,Tomato___Bacterial_spot,Tomato___Early_blight,False,0.85947233,0.9427139,0.3220641
+/content/PlantDoc/test/Tomato leaf bacterial spot/bact-spot-fig-1.jpg,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,False,0.26458392,0.32604337,0.13850006
+/content/PlantDoc/test/Tomato leaf bacterial spot/tomato_V8.jpg,Tomato___Bacterial_spot,Tomato___Leaf_Mold,False,0.582976,0.64642334,0.2790592
+/content/PlantDoc/test/Tomato leaf bacterial spot/tomato_bacterial-speck_01_zoom.jpg,Tomato___Bacterial_spot,Potato___Early_blight,False,0.82443017,0.91861564,0.31576857
+/content/PlantDoc/test/Tomato leaf late blight/110822-206-Tomato-blight.jpg,Tomato___Late_blight,Tomato___Late_blight,True,0.96630156,0.9921618,0.51198167
+/content/PlantDoc/test/Tomato leaf late blight/18c.jpg,Tomato___Late_blight,Tomato___Late_blight,True,0.848235,0.94376063,0.34196457
+/content/PlantDoc/test/Tomato leaf late blight/636368370164094909-late-blight-15-.jpg,Tomato___Late_blight,Tomato___Late_blight,True,0.96393514,0.9929563,0.4271828
+/content/PlantDoc/test/Tomato leaf late blight/70.jpg,Tomato___Late_blight,Tomato___Late_blight,True,0.9397583,0.9840443,0.40766844
+/content/PlantDoc/test/Tomato leaf late blight/E%29Tomato-late-blight-foliar.jpg,Tomato___Late_blight,Tomato___Late_blight,True,0.6656477,0.81298417,0.22231631
+/content/PlantDoc/test/Tomato leaf late blight/IMG_5808.jpg,Tomato___Late_blight,Tomato___Late_blight,True,0.97295696,0.994582,0.47460607
+/content/PlantDoc/test/Tomato leaf late blight/LateBlt09_06.jpg,Tomato___Late_blight,Tomato___Late_blight,True,0.62219006,0.6892907,0.2659329
+/content/PlantDoc/test/Tomato leaf late blight/dsc_8148cs.jpg,Tomato___Late_blight,Tomato___Late_blight,True,0.7182031,0.830797,0.29021516
+/content/PlantDoc/test/Tomato leaf late blight/image.jpg,Tomato___Late_blight,Tomato___Late_blight,True,0.97301495,0.99573416,0.40229368
+/content/PlantDoc/test/Tomato leaf late blight/late_blight_tomato_leaf_spore1x1200.jpg,Tomato___Late_blight,Tomato___Late_blight,True,0.9746908,0.9948179,0.5344452
+/content/PlantDoc/test/Tomato leaf mosaic virus/9511.img.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,False,0.87863,0.96309805,0.30849165
+/content/PlantDoc/test/Tomato leaf mosaic virus/D%29AlfMov.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,False,0.7493236,0.89006925,0.24631694
+/content/PlantDoc/test/Tomato leaf mosaic virus/Tomato-Mosaic-1wdr2jx-300x225.jpg,Tomato___Tomato_mosaic_virus,Potato___Early_blight,False,0.4094321,0.4676709,0.17599733
+/content/PlantDoc/test/Tomato leaf mosaic virus/everystockphoto-21099455-l.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,False,0.7125628,0.876743,0.21416035
+/content/PlantDoc/test/Tomato leaf mosaic virus/ill-tomato-of-tomato-mosaic-virus-DBE17N.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,False,0.6892219,0.77331907,0.28812078
+/content/PlantDoc/test/Tomato leaf mosaic virus/page_2.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,False,0.98024315,0.9979171,0.40639016
+/content/PlantDoc/test/Tomato leaf mosaic virus/tmv-tomato-34.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,False,0.9738549,0.9970061,0.37172818
+/content/PlantDoc/test/Tomato leaf mosaic virus/tmv-tomato-9.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,False,0.8011233,0.9379508,0.23451617
+/content/PlantDoc/test/Tomato leaf mosaic virus/toma_TMV.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,False,0.901548,0.96814615,0.34912813
+/content/PlantDoc/test/Tomato leaf mosaic virus/tomato_virus_04_zoom.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,False,0.94444644,0.9850006,0.4084037
+/content/PlantDoc/test/Tomato mold leaf/49%20Leafmold%20Bottom.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,False,0.687823,0.79192364,0.2633634
+/content/PlantDoc/test/Tomato mold leaf/50%20Leafmold%20Top.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,False,0.7594716,0.884427,0.26304153
+/content/PlantDoc/test/Tomato mold leaf/BIGSD.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,False,0.99208856,0.9994209,0.48169774
+/content/PlantDoc/test/Tomato mold leaf/black_leaf_mold_in_zina_tina.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,False,0.7336778,0.82108617,0.34006667
+/content/PlantDoc/test/Tomato mold leaf/dscn6689.jpg,Tomato___Leaf_Mold,Tomato___Early_blight,False,0.8112757,0.91542745,0.28946513
+/content/PlantDoc/test/Tomato mold leaf/fungus-univ-of-minnesoeta.jpg,Tomato___Leaf_Mold,Tomato___Early_blight,False,0.5216732,0.61159086,0.21533488
+/content/PlantDoc/test/grape leaf black rot/03gb.jpg,Grape___Black_rot,Tomato___Late_blight,False,0.783869,0.8713984,0.3376945
+/content/PlantDoc/test/grape leaf black rot/35589125035_662dd5b258_b.jpg,Grape___Black_rot,Grape___Black_rot,True,0.87063235,0.9594369,0.32875538
+/content/PlantDoc/test/grape leaf black rot/5-29black-rot-chardRR.jpg,Grape___Black_rot,Grape___Black_rot,True,0.9923151,0.9994629,0.46982375
+/content/PlantDoc/test/grape leaf black rot/Black%20rot%20on%20foliage.jpg,Grape___Black_rot,Grape___Black_rot,True,0.77346116,0.89922273,0.26437777
+/content/PlantDoc/test/grape leaf black rot/Black%20rot%20on%20foliage2.jpg,Grape___Black_rot,Grape___Black_rot,True,0.8399921,0.94602257,0.28452322
+/content/PlantDoc/test/grape leaf black rot/brleaf2_zoom.jpg,Grape___Black_rot,Grape___Black_rot,True,0.6628385,0.75488275,0.28802148
+/content/PlantDoc/test/grape leaf black rot/grape_F15a.jpg,Grape___Black_rot,Tomato___Septoria_leaf_spot,False,0.382323,0.4485687,0.1670193
+/content/PlantDoc/test/grape leaf black rot/piano%20gully%20spray%20seed%20damage%2006%20%289%29.JPG.jpg,Grape___Black_rot,Grape___Black_rot,True,0.84774965,0.94725615,0.29785103

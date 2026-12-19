@@ -1,0 +1,3 @@
+domain,healthy,diseased,healthy_as_disease,disease_as_healthy,healthy_correct_crop,healthy_wrong_crop,healthy_recall_pct,disease_recall_pct
+PlantVillage,998,2757,5,21,991,2,99.49899799599199,99.23830250272034
+PlantWild,212,530,193,10,17,2,8.962264150943396,98.11320754716981
