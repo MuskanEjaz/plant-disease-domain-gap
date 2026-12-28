@@ -1,17 +1,7 @@
-# Local data, training state and private transfer bundles
+# Local data and private transfer bundles
 data/
-*.pt
-*.pth
-*.ckpt
-*.safetensors
 *.zip
-outputs/swin_external/
 outputs/smoke/
-
-# Original Colab exports are tracked in results/baseline_colab/
-/baseline_test_scores.csv
-/plantdoc_confusion_matrix.png
-/plantdoc_per_class.csv
 
 # Environments, credentials and local tooling
 .venv*/

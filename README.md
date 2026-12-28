@@ -21,13 +21,13 @@ The saved village.csv and wild.csv manifests under outputs/healthy17 provide pat
 
 Resize each image to 128 by 128 pixels. Calculate six RGB statistics, 24 colour histogram bins and 16 bins for horizontal and vertical brightness differences. Compare logistic regression with standardized features, a decision tree and a random forest. Fit each on lab data alone and on pooled lab and field training data. Use mean validation macro-F1 across domains for selection. Test the lab logistic baseline and the selected model.
 
-Only outputs/classical contains current model results. Each run saves validation.csv, test.csv and confusion matrices. Scores are fractions. The existing reports, presentation, historical result folders and other output metrics describe the earlier study and must not be quoted for these classifiers. The original source remains available in Git history.
+Model results live in outputs/classical. Each run saves validation.csv, test.csv and confusion matrices. Scores are fractions. Other output folders contain dataset manifests and audit records.
 
 ## Classical submission
 
 - [Midterm report](docs/Classical_Midterm.pdf) covers related work, design, early measurements, challenges and the revision.
 - [Final paper](docs/Classical_Final.pdf) and [IEEEtran source](docs/Classical_Final.tex) report the 12-class experiment. Compile from docs/ with the outputs/ folder alongside docs/.
-- [Presentation](Presentation/Classical-ML.pptx) and [speaker script](Presentation/Classical-Script.md) use those same runs. Earlier materials without the Classical prefix are historical.
+- [Presentation](Presentation/Classical-ML.pptx) and [speaker script](Presentation/Classical-Script.md) use those same runs.
 
 ## Reading outputs/classical/main12
 
