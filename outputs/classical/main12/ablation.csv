@@ -1,0 +1,13 @@
+mode,features,domain,f1
+lab,colour,lab,0.8980216667975923
+lab,colour,field,0.05607678031359808
+lab,texture,lab,0.5983930850122475
+lab,texture,field,0.07137351475514576
+lab,both,lab,0.9243414664227337
+lab,both,field,0.049102587821141276
+mixed,colour,lab,0.9043273869939635
+mixed,colour,field,0.1835373927239949
+mixed,texture,lab,0.5850481591119648
+mixed,texture,field,0.12071981196298137
+mixed,both,lab,0.9238736135180656
+mixed,both,field,0.17324155677945752

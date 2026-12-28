@@ -1,0 +1,207 @@
+﻿\documentclass[conference,a4paper]{IEEEtran}
+\usepackage{graphicx}
+\graphicspath{{../outputs/classical/main12/}{../outputs/}}
+\newcommand{\plot}[2]{\begin{figure}[!ht]\centering\includegraphics[width=\columnwidth]{#1}\caption{#2}\end{figure}}
+\begin{document}
+\title{Do Colour and Texture Transfer from Laboratory Leaves to Field Photographs?}
+\author{\IEEEauthorblockN{Muskan Ejaz, Zainab Hashmi and Juwairiya Haroon}}
+\maketitle
+\begin{abstract}
+We test whether simple visual measurements transfer between controlled and field photographs of twelve crop--disease categories. Each image is described by 30 colour statistics and 16 local contrast measurements. We compare logistic regression, a decision tree and a random forest with and without 856 labelled field training examples. A validation-selected mixed forest reached 90.60\% macro-F1 on 2,757 held-out PlantVillage images and 14.13\% on 99 PlantDoc images. The field gain over lab-only logistic regression was 8.29 percentage points, but five classes had zero field recall. Adding texture to colour improved mixed forest validation in the lab and slightly reduced it in the field. These findings show that a strong in-domain ranking can conceal poor recognition across collections.
+\end{abstract}
+\begin{IEEEkeywords}
+plant disease classification, domain shift, handcrafted features, error analysis
+\end{IEEEkeywords}
+
+\section{Introduction}
+A label such as potato late blight can describe either a detached leaf against a uniform board or a partly obscured leaf in a dense canopy. An image classifier observes the full photograph. Much of the colour and local contrast in the second scene may come from objects that carry no information about disease. A successful lab evaluation therefore leaves open a practical question. Which measurements still distinguish the same classes when the image source changes?
+
+We study the problem as supervised classification with a fixed vocabulary. The predictor receives one photograph and returns one crop--condition pair. This definition makes a botanical distinction consequential. A model that identifies late blight but switches the host from potato to tomato is wrong. We preserve these errors in the evaluation because collapsing the host labels would hide a failure in the intended task.
+
+Our first question concerns transfer without field supervision. We train a linear decision rule on controlled images and apply the same parameters to two held-out collections. Our second question concerns the intervention. We compare three classifier families under two training distributions, keeping the representation unchanged. Finally, we separate evidence from the distribution of colours and from local variation in brightness. This comparison tests a common intuition that ignoring colour should make the representation less sensitive to changes in illumination.
+
+Our contribution is a matched analysis of these decisions. The same image splits support the comparison of linear and nonlinear rules, a feature removal experiment, and a paired audit of individual mistakes. This design lets us distinguish an improvement in average field performance from a gain confined to a few common classes. We also ask whether a confident decision should be trusted equally in both domains.
+
+\section{Related Work}
+Hughes and Salath\'e introduced a public collection of plant health photographs for image-based diagnosis \cite{pv}. Controlled acquisition makes it possible to collect many labelled instances while reducing nuisance variation. The same regularity can make an evaluation optimistic if the intended use involves a camera, site or background absent from the training set. Mohanty et al. found high held-out accuracy within the source collection and a considerable decline on external photographs \cite{transfer}. Different category sets and metrics preclude a direct numerical comparison with our study.
+
+Singh et al. introduced PlantDoc and investigated classification under more variable conditions \cite{pd}. The distinction between cropped and whole-image evaluation matters for our design. Cropping introduces an additional decision about which plant part to retain. We use full frames throughout. This removes reliance on a localisation step and exposes the vulnerability of global statistics to clutter.
+
+Noyan reported that even eight background pixels contained predictive information in PlantVillage \cite{bias}. This finding motivates a direct feature test rather than an assumption that a large colour weight is evidence of symptom recognition. The location of a discriminative pixel cannot be recovered from the histograms in this study. We therefore interpret a colour advantage as a property of the photographs and their labels.
+
+Phadikar et al. used symptom properties including colour change, lesion shape and location to classify rice diseases \cite{rice}. Their approach describes specific infected regions. We consider what can be recovered when such regions are unavailable. Pooling statistics removes the need for a lesion mask but also discards the arrangement of spots relative to veins and margins. Our comparison quantifies how much performance remains with this constraint.
+
+Breiman's random forests exploit diversity among trees to reduce the instability of individual partitions \cite{rf}. Averaging may help with noisy measurements in a familiar distribution. It offers no guarantee when a previously useful feature changes its association with the label. We therefore evaluate a single tree and an ensemble against the same linear baseline on both domains.
+
+\section{Data and Evaluation Design}
+\subsection{A shared prediction space}
+The intersection of labels contains apple scab, corn gray leaf spot, grape black rot, squash powdery mildew, early and late blight in potato, and six tomato conditions. These are bacterial spot, early blight, late blight, leaf mold, Septoria leaf spot and mosaic virus. Generic host labels were excluded. We excluded classes with no target test examples because the paired class comparison requires observable outcomes on both sides.
+
+\plot{fig_domain_examples.png}{Examples from the matched categories. Columns share labels across datasets. The two rows show different photographs, so the comparison does not isolate a background effect.}
+
+\begin{table}[!ht]\centering
+\caption{Images after screening. The lab-only condition uses no PlantDoc training images.}
+\begin{tabular}{lrrr}\hline
+Collection & Train & Validation & Test\\\hline
+PlantVillage & 9,796 & 1,729 & 2,757\\
+PlantDoc & 856 & 215 & 99\\\hline
+\end{tabular}\end{table}
+
+\subsection{Overlap and conflicting annotations}
+We retained the original test assignments and used the stored PlantVillage manifest to reproduce a stratified split. Three source training files matched test images and five more were redundant copies in the training pool. Each retained image was checked against its recorded SHA-256 digest before computing its features. This ties the experimental inputs to the earlier audit even if the archive is repackaged.
+
+The PlantDoc training folders supplied 1,083 candidate files. We compared exact hashes against the source and test sets and grouped training copies by content. Two copies of the same potato picture carried incompatible early and late blight labels. Discarding both prevents an arbitrary ordering of filenames from resolving a scientific disagreement.
+
+Exact matching misses re-encoded files. We resized grayscale photographs to nine columns and eight rows and compared adjacent intensities across each row. This produces a 64-bit fingerprint. We excluded field training candidates within six differing bits of a field test photograph. The prior audit flagged four additional visual matches, including cross-host disagreements. The threshold trades missed transformations against false exclusions. It cannot establish that the remaining photographs are independent plants.
+
+We split the remaining field pool by label with a fixed random seed of 42. All experiments use the same assignments. A labelled field validation set contributes to model selection. The prespecified lab logistic model is the direct measure of source-only transfer. An algorithm chosen using field validation has already benefited from target information even when its coefficients were fitted only on lab photographs.
+
+\subsection{What success means}
+For class $k$, let $TP_k$, $FP_k$ and $FN_k$ denote true positives, false positives and false negatives. Our principal measure is
+\begin{equation}
+ F_{\mathrm{macro}}=\frac{1}{12}\sum_{k=1}^{12}
+ \frac{2TP_k}{2TP_k+FP_k+FN_k}.
+\end{equation}
+An undefined term receives zero. The metric gives equal weight to each label. Accuracy instead averages correctness over images. Reporting both matters because the lab test set contains 436 bacterial spot cases but only 66 tomato mosaic cases. Always predicting the most frequent lab training class would produce 15.81\% accuracy on the lab test and 9.09\% on the field test.
+
+We define the domain gap as lab macro-F1 minus field macro-F1 in percentage points. A small gap is insufficient evidence of success because lowering the source score alone can narrow it. We rank the six complete-feature candidates by the arithmetic mean of the two validation scores and report both test scores separately. This gives equal weight to the two environments despite their different validation sizes.
+
+\section{Methods}
+\subsection{A fixed visual representation}
+All photographs are converted to RGB and resized to $128 \times 128$ using bilinear interpolation. Fixed resolution makes a one-pixel difference comparable in image coordinates. Physical distances may still differ with camera framing.
+
+The first six measurements are the means and standard deviations of the three RGB channels after scaling by 255. The next 24 describe the distributions of hue, saturation and value. We divide each channel into eight equal bins and divide the counts by the number of pixels. Two photographs with a similar mean green value can then differ in the proportion of pale, dark and saturated areas. Global summaries are insensitive to the position of a discoloured area. This property also prevents them from distinguishing a brown lesion from brown soil on the basis of location.
+
+The final 16 values describe texture. For each horizontal and vertical pair of neighbouring grayscale pixels we take the absolute intensity difference. Each direction has a separate histogram with boundaries at 0, 2, 4, 8, 16, 32, 64, 128 and 256. We normalize by the number of adjacent pairs in that direction. Narrow low-contrast bins distinguish smooth surfaces from subtle fluctuations. Larger bins collect strong boundaries that can arise from veins, lesion edges or background objects.
+
+\subsection{Learning rules}
+We fit multinomial logistic regression to standardized features. Training means and scales are fitted inside the pipeline so validation and test observations do not influence them. A linear log-odds model gives a reference for asking whether threshold interactions are useful. We allow up to 2,000 optimizer iterations.
+
+A decision tree partitions feature space using Gini impurity and a maximum depth of twelve. It can represent a different threshold on brightness for pale and saturated images. Small leaves can produce extreme probability estimates, motivating explicit comparison of training and validation scores. A forest averages class probabilities across 150 randomized trees with at least two samples per leaf. We fix both tree estimators' random states to 42. The comparison concerns these configurations rather than an exhaustive search for the best model in each family.
+
+\subsection{Training distributions and ablations}
+The lab condition contains the 9,796 controlled training examples. The mixed condition appends 856 field examples without replication. Only about 8\% of the resulting training set comes from the target collection. The contrast measures the value of adding this labelled pool under ordinary empirical weighting. It cannot separate additional sample size from greater scene variety.
+
+For each training distribution we refit the forest on colour alone and texture alone. These four additional fits are diagnostic controls. They do not enter the selection competition. Refitting allows a model to exploit the remaining features after a group is removed. Impurity importance provides a complementary description of how the complete forest split its training samples. Group totals depend on the number of variables and correlations, so the validation ablation is the stronger test of predictive utility.
+
+\subsection{Uncertainty and reliability}
+We resample test indices within each true class 2,000 times using seed 42, retaining both predictions for each sampled photograph. The 2.5th and 97.5th percentiles of the paired macro-F1 difference describe test sampling variation at the observed class sizes. The models remain fixed. This calculation omits training randomness, repeated plant identity and uncertainty in the annotations.
+
+We define confidence as the largest class probability. In each of ten equal-width confidence intervals we compare mean confidence with the observed fraction correct. Expected calibration error (ECE) is the weighted average absolute discrepancy, with weights equal to the fraction of observations per interval. A low ECE can accompany low accuracy. We inspect the most confident mistakes alongside the frequency of every directed confusion.
+
+\section{Results}
+\subsection{Model selection and fit}
+Table II compares all six candidates before the test evaluation. Lab-only logistic regression reached 85.27\% lab validation macro-F1. The forest increased this to 92.43\%, yet it ranked last among the three lab-only classifiers on field validation. The ranking reversal is important for model selection. If lab validation alone were used, the apparent advantage of the forest would suggest a general improvement even though its field validation score was only 4.91\%.
+
+\begin{table}[!ht]\centering
+\caption{Macro-F1 in percent. Train refers to the fitted sample. The last three columns use validation images.}
+\begin{tabular}{lrrrr}\hline
+Training / rule & Train & Lab & Field & Mean\\\hline
+Lab / logistic &86.89&85.27&5.78&45.52\\
+Lab / tree &89.54&72.82&7.28&40.05\\
+Lab / forest &99.93&92.43&4.91&48.67\\
+Mixed / logistic &76.00&78.88&10.10&44.49\\
+Mixed / tree &84.46&70.76&7.60&39.18\\
+Mixed / forest &99.89&92.39&17.32&\textbf{54.86}\\\hline
+\end{tabular}\end{table}
+
+The single lab tree scored 89.54\% on its training photographs and 72.82\% on validation. The 16.72-point gap substantially exceeded the linear classifier's 1.62 points. This pattern is consistent with unstable partitions that fit individual training images. Averaging helped within the lab collection, although the comparison also changes the leaf size constraint.
+
+For the mixed forest, calculating training performance on the field subset alone reveals a more severe problem. It scored 99.69\% on field training and 17.32\% on field validation, an 82.37-point gap. The corresponding same-domain gap on the lab subset was 7.53 points. The high training score rules out an inability to fit the field training labels. It is compatible with learning image-specific patterns that rarely recur in new field scenes. A larger and more diverse target pool, or stronger constraints on tree complexity, could address this failure. The present comparison does not distinguish those remedies.
+
+\plot{fit.png}{Training and validation macro-F1 as fractions. For mixed models the training bar includes both domains. The gap to field validation should therefore be interpreted alongside the field-only training scores.}
+
+\subsection{Which measurements transferred?}
+The complete mixed forest assigned 72.68\% of aggregate impurity reduction to colour measurements and 27.32\% to texture. There were 30 colour variables and 16 texture variables, so these totals do not constitute a controlled comparison. Table III instead holds the learner and validation examples fixed while changing the available measurements.
+
+\begin{table}[!ht]\centering
+\caption{Random forest validation macro-F1 (\%) after refitting on each feature family.}
+\begin{tabular}{lrr|rr}\hline
+&\multicolumn{2}{c|}{Lab training}&\multicolumn{2}{c}{Mixed training}\\
+Features & Lab & Field & Lab & Field\\\hline
+Colour &89.80&5.61&90.43&18.35\\
+Texture &59.84&7.14&58.50&12.07\\
+Both &92.43&4.91&92.39&17.32\\\hline
+\end{tabular}\end{table}
+
+With mixed training, adding texture to colour improved lab validation by 1.95 percentage points using unrounded scores. Field validation decreased by 1.03 points. The colour-only forest therefore warrants a prospective comparison. This result is exploratory because the feature groups were evaluated on the same validation split. We retained the complete-feature selection rule and did not promote the ablation with the highest field score after inspection.
+
+The effect of field supervision was much larger for colour than for texture. Colour-only field validation increased from 5.61\% to 18.35\%, whereas texture-only performance rose from 7.14\% to 12.07\%. The evidence does not support the initial expectation that dropping colour would consistently improve transfer. Contrast histograms can also change with distance, clutter and camera sharpness.
+
+\plot{mixed_forest_importance.png}{Ten largest contributions to impurity reduction in the mixed forest. Bin numbering starts at zero. The grouping experiment in Table III addresses predictive utility directly.}
+
+\subsection{Held-out comparison}
+The mixed forest obtained the highest mean validation score, 54.86\%. Table IV compares this fixed selection with the prespecified logistic baseline. On PlantVillage, the forest made 239 mistakes compared with 401 for logistic regression. On PlantDoc it correctly identified 16 images compared with seven for the baseline. These are net changes. Individual improvements and regressions can occur on different photos.
+
+\begin{table}[!ht]\centering
+\caption{Held-out performance in percent. Confidence is the mean maximum probability. ECE is in points.}
+\begin{tabular}{llrrrr}\hline
+Collection & Rule & Accuracy & F1 & Conf. & ECE\\\hline
+Lab & Logistic &85.46&85.03&83.42&2.08\\
+Lab & Forest &91.33&90.60&66.77&24.56\\
+Field & Logistic &7.07&5.84&85.38&78.31\\
+Field & Forest &16.16&14.13&21.60&5.44\\\hline
+\end{tabular}\end{table}
+
+The paired gain in lab macro-F1 was 5.57 points with a 95\% bootstrap interval of 4.18 to 6.89. The field gain was 8.29 points with an interval of 2.54 to 13.63. The latter estimate is much less precise. Changing both the learner and its training distribution prevents attributing the entire test gain to field supervision. A more specific comparison is available on validation, where the same forest configuration improved from 4.91\% to 17.32\% in the field after mixing.
+
+Although both test scores improved, the domain gap narrowed only from 79.19 to 76.47 points. The difference between an 8.29-point field gain and a 2.72-point reduction in the gap reflects simultaneous improvement on the source. Presenting the field gain without the remaining gap would obscure the central failure.
+
+\section{Error Analysis}
+\subsection{Which labels disappear?}
+Table V shows that the field errors were highly uneven. Squash powdery mildew achieved the highest field F1, 47.06\%, by recovering four of six true cases with eleven predictions. Potato early blight recovered three of eight, with three correct among seven predictions. Even the strongest field class fell far below its lab F1.
+
+\begin{table}[!ht]\centering
+\caption{Selected forest by class. Field support is a count. All scores are percentages. P and R denote field precision and recall.}
+\setlength{\tabcolsep}{4pt}\begin{tabular}{lrrrrr}\hline
+Category & Lab F1 & Count & P & R & Field F1\\\hline
+Apple scab &83.48&10&8.33&10.00&9.09\\
+Corn gray spot &95.61&4&25.00&25.00&25.00\\
+Grape black rot &85.80&8&0&0&0\\
+Potato early blight &92.40&8&42.86&37.50&40.00\\
+Potato late blight &86.87&8&0&0&0\\
+Squash mildew &97.64&6&36.36&66.67&47.06\\
+Tomato bacterial spot &95.32&9&0&0&0\\
+Tomato early blight &80.40&9&25.00&11.11&15.38\\
+Tomato late blight &89.75&10&9.38&30.00&14.29\\
+Tomato leaf mold &93.22&6&0&0&0\\
+Tomato Septoria &91.97&11&14.29&27.27&18.75\\
+Tomato mosaic &94.74&10&0&0&0\\\hline
+\end{tabular}\end{table}
+
+Five classes had no correct field prediction. Together these classes accounted for 41 photographs. Tomato bacterial spot is a particularly informative failure. It supplied the largest lab training class and achieved 95.32\% lab test F1, yet the model missed all nine field cases. Scarcity of source examples alone cannot explain this pattern.
+
+\plot{mixed_forest_PlantDoc_heatmap.png}{Field confusion counts for the selected forest. Each row is a true class. Blank cells contain zero observations. The tomato late blight column collects errors across several hosts.}
+
+The model predicted tomato late blight 32 times. Only three predictions were correct. Five apple scab and five tomato mosaic images received this label, as did four potato late blight images. This last error preserves the disease name but changes the host. A single lesion classifier cannot explain all three patterns. A future system could test host recognition separately before attempting within-host discrimination.
+
+\subsection{Probability estimates and visual inspection}
+The lab-only classifier averaged 85.38\% confidence on field images despite getting only 7.07\% right. It made 54 incorrect field decisions at confidence of at least 90\%. Its low lab ECE therefore offered little assurance of field reliability. The forest behaved differently. On the lab set, mean confidence fell well below accuracy. On field images it averaged 21.60\% confidence with 16.16\% accuracy. Its small field ECE reflects cautious predictions rather than useful diagnostic performance.
+
+For 89 of 99 field images the forest assigned no more than 30\% probability to its winning label. A rule that accepted only predictions above 50\% would accept one image and that decision was incorrect. This example illustrates the need to measure both coverage and errors among accepted cases before proposing a referral rule.
+
+\plot{mixed_forest_PlantDoc_mistakes.png}{Six highest-confidence errors of the selected forest. The top line gives the annotation and the lower line gives the prediction and its probability. This deliberately selected panel illustrates failure modes rather than their prevalence.}
+
+The highest-confidence mistake shows a spotted tomato leaf surrounded by green foliage. The model assigned squash powdery mildew. Another image shows a damaged potato leaf against a dark background, while a third contains a hand holding a plant. The coexistence of errors on isolated and cluttered leaves cautions against attributing the gap entirely to clutter. The panels cannot identify which pixels caused a decision. A controlled experiment would compare a whole frame with a manually verified crop of the same image.
+
+\section{Limitations and Next Steps}
+The cross-collection design changes capture conditions, image quality, disease presentation and annotation practice together. No pair of photographs documents the same biological specimen under controlled changes of lighting or background. The measured gap is therefore a property of these collections. It cannot be interpreted as an independent effect of lighting.
+
+The field test has only four corn images. One changed decision moves corn recall by 25 points. Within-class resampling cannot generate unobserved cases, and a class with no observed successes cannot acquire a true positive under this procedure. Intervals should be read conditional on the sampled photographs. Previous project work has also examined these test collections, so a prospective test on new farms is necessary.
+
+The twelve labels encode both host and disease. Four hosts have one possible disease each. Correctly identifying those hosts can suffice even without recognizing lesions. Conversely, a healthy or unknown plant must receive a disease label. The experiment supports neither healthy-leaf screening nor diagnosis of multiple simultaneous diseases.
+
+A follow-up study should reserve entire farms for final testing and obtain repeated photographs of the same plants with and without background masking. Within the remaining farms we would compare colour-only and combined forests using grouped validation, increasing minimum leaf size to test whether simpler partitions reduce the observed field fit gap. The target measures would include per-host recall, healthy false alarms and error rates at stated referral coverage.
+
+\section{Conclusion}
+Adding labelled field examples to a random forest improved field validation substantially while preserving laboratory validation. Yet the selected model recovered only 16 of 99 field labels. Texture helped the lab comparison and offered no consistent field advantage. The practical finding is that global measurements capable of distinguishing controlled photographs can fail even on well-represented diseases. Future evaluation should focus on whether the same symptoms remain recognizable across independent plants and capture conditions.
+\clearpage
+\begin{thebibliography}{6}
+\bibitem{pv} D. P. Hughes and M. Salath\'e, “An open access repository of images on plant health to enable the development of mobile disease diagnostics,” arXiv:1511.08060, 2015.
+\bibitem{transfer} S. P. Mohanty, D. P. Hughes and M. Salath\'e, “Using deep learning for image-based plant disease detection,” Frontiers in Plant Science, vol. 7, art. 1419, 2016, doi: 10.3389/fpls.2016.01419.
+\bibitem{pd} D. Singh, N. Jain, P. Jain, P. Kayal, S. Kumawat and N. Batra, “PlantDoc: A dataset for visual plant disease detection,” Proc. ACM India Joint Int. Conf. Data Science and Management of Data, pp. 249--253, 2020, doi: 10.1145/3371158.3371196.
+\bibitem{bias} M. A. Noyan, “Uncovering bias in the PlantVillage dataset,” arXiv:2206.04374, 2022.
+\bibitem{rice} S. Phadikar, J. Sil and A. K. Das, “Rice diseases classification using feature selection and rule generation techniques,” Computers and Electronics in Agriculture, vol. 90, pp. 76--85, 2013.
+\bibitem{rf} L. Breiman, “Random forests,” Machine Learning, vol. 45, pp. 5--32, 2001, doi: 10.1023/A:1010933404324.
+\end{thebibliography}
+\end{document}

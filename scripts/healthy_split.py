@@ -1,4 +1,4 @@
-"""Preserve the existing disease split and stratify the additional healthy classes separately."""
+﻿"""Preserve the existing disease split and stratify the additional healthy classes separately."""
 import csv
 from collections import defaultdict
 from pathlib import Path
@@ -52,7 +52,7 @@ def village(refs):
 
 
 def wild(refs):
-    baseline = pd.read_csv(ROOT/"outputs/plantwild/predictions.csv")
+    baseline = pd.read_csv(ROOT/"outputs/plantwild/audit.csv").query("status == 'keep'")
     assert len(baseline)==530
     for row in baseline.itertuples():
         digest,bits = fingerprint((DATA/"wild"/row.path).read_bytes())

@@ -1,0 +1,13 @@
+label,precision,recall,f1,support
+Apple___Apple_scab,0.08333333333333333,0.1,0.09090909090909091,10
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.25,0.25,0.25,4
+Grape___Black_rot,0.0,0.0,0.0,8
+Potato___Early_blight,0.42857142857142855,0.375,0.4,8
+Potato___Late_blight,0.0,0.0,0.0,8
+Squash___Powdery_mildew,0.36363636363636365,0.6666666666666666,0.47058823529411764,6
+Tomato___Bacterial_spot,0.0,0.0,0.0,9
+Tomato___Early_blight,0.25,0.1111111111111111,0.15384615384615385,9
+Tomato___Late_blight,0.09375,0.3,0.14285714285714285,10
+Tomato___Leaf_Mold,0.0,0.0,0.0,6
+Tomato___Septoria_leaf_spot,0.14285714285714285,0.2727272727272727,0.1875,11
+Tomato___Tomato_mosaic_virus,0.0,0.0,0.0,10
